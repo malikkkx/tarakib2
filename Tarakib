@@ -1,0 +1,2783 @@
+<!DOCTYPE html>
+<!DOCTYPE html>
+
+<html dir="rtl" lang="ar">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>التراكيب اللغوية ٢ — ورقة المراجعة الشاملة</title>
+<link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&amp;family=Scheherazade+New:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<style>  html { scroll-behavior: smooth; }
+
+  :root {
+    --navy: #0d2b4e;
+    --navy-light: #1a3f6f;
+    --gold: #c49a28;
+    --gold-light: #e8bf5a;
+    --gold-pale: #f7e9c0;
+    --teal: #1a7f8c;
+    --teal-light: #2aa8b8;
+    --white: #fdfaf4;
+    --cream: #f5edda;
+    --text: #1a1208;
+    --text-light: #4a3c28;
+    --shadow: rgba(13,43,78,0.18);
+  }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+
+  body {
+    font-family: 'Amiri', 'Scheherazade New', serif;
+    background: var(--white);
+    color: var(--text);
+    direction: rtl;
+    overflow-x: hidden;
+  }
+
+  /* ===== HEADER ===== */
+  .site-header {
+    background: linear-gradient(135deg, var(--navy) 0%, var(--navy-light) 60%, #14527a 100%);
+    padding: 0;
+    position: relative;
+    overflow: hidden;
+  }
+  .site-header::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background:
+      radial-gradient(ellipse at 10% 50%, rgba(196,154,40,0.15) 0%, transparent 60%),
+      radial-gradient(ellipse at 90% 20%, rgba(42,168,184,0.12) 0%, transparent 50%);
+  }
+  .header-inner {
+    position: relative;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 50px 40px 40px;
+    text-align: center;
+  }
+  .header-badge {
+    display: inline-block;
+    background: linear-gradient(135deg, var(--gold), var(--gold-light));
+    color: var(--navy);
+    font-size: 0.9rem;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    padding: 6px 22px;
+    border-radius: 30px;
+    margin-bottom: 20px;
+  }
+  .header-title {
+    font-family: 'Scheherazade New', serif;
+    font-size: clamp(2.2rem, 5vw, 3.6rem);
+    font-weight: 700;
+    color: #fff;
+    line-height: 1.3;
+    margin-bottom: 12px;
+    text-shadow: 0 2px 20px rgba(0,0,0,0.3);
+  }
+  .header-subtitle {
+    font-family: 'Amiri', serif;
+    font-size: 1.2rem;
+    color: var(--gold-light);
+    margin-bottom: 30px;
+  }
+  .header-ornament {
+    color: var(--gold);
+    font-size: 2rem;
+    letter-spacing: 12px;
+    opacity: 0.7;
+  }
+
+  /* ===== NAVIGATION ===== */
+  .toc-section {
+    background: var(--navy);
+    padding: 30px 40px;
+    border-bottom: 3px solid var(--gold);
+  }
+  .toc-section h2 {
+    color: var(--gold-light);
+    font-size: 1.1rem;
+    margin-bottom: 18px;
+    text-align: center;
+    font-family: 'Scheherazade New', serif;
+  }
+  .toc-grid {
+    max-width: 1100px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+    gap: 8px;
+  }
+  .toc-item {
+    background: rgba(255,255,255,0.07);
+    border: 1px solid rgba(196,154,40,0.25);
+    border-radius: 8px;
+    padding: 8px 14px;
+    cursor: pointer;
+    transition: all 0.25s;
+    font-size: 0.82rem;
+    color: #c8d8e8;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    text-decoration: none;
+  }
+  .toc-item:hover {
+    background: rgba(196,154,40,0.2);
+    border-color: var(--gold);
+    color: var(--gold-light);
+    transform: translateY(-1px);
+  }
+  .toc-num {
+    background: var(--gold);
+    color: var(--navy);
+    border-radius: 50%;
+    width: 22px;
+    height: 22px;
+    font-size: 0.72rem;
+    font-weight: 700;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+  }
+
+  /* ===== MAIN CONTENT ===== */
+  .main-content {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 50px 30px;
+  }
+
+  /* ===== LESSON CARD ===== */
+  .lesson-card {
+    background: #fff;
+    border-radius: 20px;
+    margin-bottom: 50px;
+    box-shadow: 0 4px 30px var(--shadow);
+    overflow: hidden;
+    border: 1px solid rgba(196,154,40,0.15);
+    animation: fadeUp 0.5s ease both;
+  }
+  @keyframes fadeUp {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+
+  .lesson-header {
+    background: linear-gradient(135deg, var(--navy), var(--navy-light));
+    padding: 28px 36px;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    position: relative;
+    overflow: hidden;
+  }
+  .lesson-header::after {
+    content: '';
+    position: absolute;
+    left: -20px;
+    top: -30px;
+    width: 120px;
+    height: 120px;
+    background: radial-gradient(circle, rgba(196,154,40,0.2), transparent 70%);
+    pointer-events: none;
+  }
+  .lesson-num-badge {
+    background: linear-gradient(135deg, var(--gold), var(--gold-light));
+    color: var(--navy);
+    font-family: 'Scheherazade New', serif;
+    font-size: 1.5rem;
+    font-weight: 700;
+    min-width: 56px;
+    height: 56px;
+    border-radius: 14px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    box-shadow: 0 4px 12px rgba(196,154,40,0.4);
+  }
+  .lesson-title-wrap { flex: 1; }
+  .lesson-num-text {
+    font-size: 0.78rem;
+    color: var(--gold-light);
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    margin-bottom: 3px;
+  }
+  .lesson-title {
+    font-family: 'Scheherazade New', serif;
+    font-size: clamp(1.25rem, 2.5vw, 1.7rem);
+    font-weight: 700;
+    color: #fff;
+    line-height: 1.3;
+  }
+  .lesson-tag {
+    background: rgba(42,168,184,0.25);
+    border: 1px solid var(--teal-light);
+    color: var(--teal-light);
+    border-radius: 20px;
+    padding: 4px 14px;
+    font-size: 0.78rem;
+    white-space: nowrap;
+  }
+
+  .lesson-body {
+    padding: 32px 36px;
+  }
+
+  /* ===== SECTION BLOCKS ===== */
+  .section-block {
+    margin-bottom: 28px;
+  }
+  .section-title {
+    font-family: 'Scheherazade New', serif;
+    font-size: 1.15rem;
+    font-weight: 700;
+    color: var(--navy);
+    border-right: 4px solid var(--gold);
+    padding-right: 14px;
+    margin-bottom: 14px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+  .section-title .icon { font-size: 1.1rem; }
+
+  /* ===== DEFINITION BOX ===== */
+  .def-box {
+    background: linear-gradient(135deg, #eef6ff, #f0fafc);
+    border: 1.5px solid #b8dce8;
+    border-radius: 12px;
+    padding: 18px 22px;
+    font-size: 1.02rem;
+    line-height: 1.85;
+    color: var(--text);
+    position: relative;
+  }
+  .def-box::before {
+    content: '📌';
+    position: absolute;
+    top: 14px;
+    left: 16px;
+    font-size: 1rem;
+  }
+
+  /* ===== TABLE ===== */
+  .arabic-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 1rem;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 2px 12px rgba(0,0,0,0.07);
+  }
+  .arabic-table thead {
+    background: linear-gradient(135deg, var(--navy), var(--navy-light));
+    color: #fff;
+  }
+  .arabic-table th {
+    padding: 12px 18px;
+    font-family: 'Scheherazade New', serif;
+    font-size: 0.95rem;
+    font-weight: 600;
+    text-align: center;
+    border: none;
+  }
+  .arabic-table td {
+    padding: 11px 18px;
+    text-align: center;
+    border-bottom: 1px solid #e8e0d0;
+    border-left: 1px solid #e8e0d0;
+    font-size: 1.05rem;
+    line-height: 1.6;
+  }
+  .arabic-table tr:nth-child(even) td { background: var(--cream); }
+  .arabic-table tr:hover td { background: var(--gold-pale); }
+  .arabic-table td:first-child { border-left: none; }
+  .highlight-cell {
+    font-weight: 700;
+    color: var(--navy);
+    background: var(--gold-pale) !important;
+  }
+
+  /* ===== RULE CARDS ===== */
+  .rule-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+    gap: 14px;
+  }
+  .rule-card {
+    background: linear-gradient(135deg, #fdf6e8, #fff9f0);
+    border: 1.5px solid #e8d49a;
+    border-radius: 12px;
+    padding: 16px 18px;
+    font-size: 0.97rem;
+    line-height: 1.8;
+  }
+  .rule-card .rule-head {
+    font-family: 'Scheherazade New', serif;
+    font-weight: 700;
+    color: var(--navy);
+    font-size: 1.05rem;
+    margin-bottom: 6px;
+    border-bottom: 1px dashed var(--gold);
+    padding-bottom: 6px;
+  }
+
+  /* ===== EXAMPLE PILLS ===== */
+  .examples-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 10px;
+  }
+  .example-pill {
+    background: var(--navy);
+    color: #fff;
+    border-radius: 8px;
+    padding: 7px 16px;
+    font-size: 1rem;
+    font-family: 'Scheherazade New', serif;
+    line-height: 1.6;
+    box-shadow: 0 2px 6px rgba(13,43,78,0.2);
+  }
+  .example-pill.gold {
+    background: linear-gradient(135deg, var(--gold), var(--gold-light));
+    color: var(--navy);
+    font-weight: 700;
+  }
+  .example-pill.teal {
+    background: linear-gradient(135deg, var(--teal), var(--teal-light));
+  }
+
+  /* ===== QUIZ SECTION ===== */
+  .quiz-section {
+    background: linear-gradient(135deg, #f0f7ff, #e8f5f7);
+    border: 2px solid #a8d8e0;
+    border-radius: 16px;
+    padding: 24px 28px;
+    margin-top: 24px;
+  }
+  .quiz-title {
+    font-family: 'Scheherazade New', serif;
+    font-size: 1.2rem;
+    font-weight: 700;
+    color: var(--navy);
+    margin-bottom: 18px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+  .quiz-title::before {
+    content: '✏️';
+    font-size: 1.2rem;
+  }
+  .quiz-list { list-style: none; counter-reset: quiz-counter; }
+  .quiz-list li {
+    counter-increment: quiz-counter;
+    padding: 12px 16px;
+    margin-bottom: 10px;
+    background: #fff;
+    border-radius: 10px;
+    border: 1px solid #c8e4ea;
+    font-size: 1.0rem;
+    line-height: 1.8;
+    display: flex;
+    gap: 12px;
+    align-items: flex-start;
+    box-shadow: 0 1px 4px rgba(0,0,0,0.05);
+  }
+  .quiz-list li::before {
+    content: counter(quiz-counter);
+    background: var(--teal);
+    color: white;
+    border-radius: 50%;
+    width: 26px;
+    height: 26px;
+    font-size: 0.82rem;
+    font-weight: 700;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    margin-top: 2px;
+    font-family: Arial, sans-serif;
+  }
+  .quiz-answer {
+    display: none;
+    margin-top: 6px;
+    padding: 6px 10px;
+    background: var(--gold-pale);
+    border-radius: 6px;
+    border-right: 3px solid var(--gold);
+    font-size: 0.92rem;
+    color: var(--text-light);
+  }
+  .show-answer-btn {
+    background: var(--navy);
+    color: var(--gold-light);
+    border: none;
+    border-radius: 6px;
+    padding: 5px 14px;
+    font-size: 0.8rem;
+    cursor: pointer;
+    font-family: 'Amiri', serif;
+    transition: all 0.2s;
+    margin-top: 6px;
+  }
+  .show-answer-btn:hover { background: var(--teal); }
+
+  /* ===== NOTES / TIPS ===== */
+  .note-box {
+    background: linear-gradient(135deg, #fff8e1, #fffbf0);
+    border: 1.5px solid var(--gold);
+    border-radius: 12px;
+    padding: 16px 20px;
+    font-size: 0.97rem;
+    line-height: 1.85;
+    position: relative;
+  }
+  .note-box.important {
+    background: linear-gradient(135deg, #fff0f0, #fff5f5);
+    border-color: #e05a5a;
+  }
+  .note-label {
+    font-family: 'Scheherazade New', serif;
+    font-weight: 700;
+    font-size: 0.9rem;
+    color: var(--gold);
+    margin-bottom: 6px;
+    display: block;
+  }
+  .note-label.red { color: #c0392b; }
+
+  /* ===== DECLENSION TABLE ===== */
+  .decl-container {
+    overflow-x: auto;
+    border-radius: 12px;
+    box-shadow: 0 2px 12px rgba(0,0,0,0.08);
+  }
+
+  /* ===== TWO COLUMN ===== */
+  .two-col {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+  }
+  @media (max-width: 700px) { .two-col { grid-template-columns: 1fr; } }
+
+  /* ===== DIVIDER ===== */
+  .ornamental-divider {
+    text-align: center;
+    color: var(--gold);
+    font-size: 1.4rem;
+    letter-spacing: 8px;
+    margin: 30px 0 10px;
+    opacity: 0.6;
+  }
+
+  /* ===== PROGRESS BAR ===== */
+  .sticky-progress {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 4px;
+    background: rgba(0,0,0,0.1);
+    z-index: 1000;
+  }
+  .progress-fill {
+    height: 100%;
+    background: linear-gradient(90deg, var(--gold), var(--teal-light));
+    width: 0%;
+    transition: width 0.1s;
+  }
+
+  /* ===== BACK TO TOP ===== */
+  .back-top {
+    position: fixed;
+    bottom: 28px;
+    left: 28px;
+    background: var(--navy);
+    color: var(--gold-light);
+    border: 2px solid var(--gold);
+    border-radius: 50%;
+    width: 48px;
+    height: 48px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.4rem;
+    cursor: pointer;
+    box-shadow: 0 4px 14px rgba(0,0,0,0.3);
+    transition: all 0.2s;
+    opacity: 0;
+    pointer-events: none;
+    z-index: 999;
+  }
+  .back-top.visible { opacity: 1; pointer-events: all; }
+  .back-top:hover { background: var(--teal); transform: translateY(-2px); }
+
+  /* ===== FOOTER ===== */
+  .site-footer {
+    background: var(--navy);
+    color: rgba(255,255,255,0.5);
+    text-align: center;
+    padding: 30px;
+    font-size: 0.85rem;
+    border-top: 3px solid var(--gold);
+  }
+  .site-footer strong { color: var(--gold-light); }
+
+  /* tag styles */
+  .tag { display: inline-block; font-size: 0.85rem; padding: 2px 10px; border-radius: 20px; }
+  .tag.marfoo3 { background: #e8f5e9; color: #2e7d32; border: 1px solid #a5d6a7; }
+  .tag.mansoob { background: #fff3e0; color: #e65100; border: 1px solid #ffcc80; }
+  .tag.majroor { background: #f3e5f5; color: #6a1b9a; border: 1px solid #ce93d8; }
+  .tag.majzoom { background: #fce4ec; color: #880e4f; border: 1px solid #f48fb1; }
+
+  ul.bullet-list { padding-right: 20px; }
+  ul.bullet-list li {
+    margin-bottom: 8px;
+    font-size: 1rem;
+    line-height: 1.8;
+    list-style: none;
+    padding-right: 20px;
+    position: relative;
+  }
+  ul.bullet-list li::before {
+    content: '◆';
+    position: absolute;
+    right: 0;
+    color: var(--gold);
+    font-size: 0.65rem;
+    top: 7px;
+  }
+
+  .exercise-prompt {
+    width: 100%;
+    line-height: 1.9;
+    margin-bottom: 6px;
+  }
+</style>
+</head>
+<body>
+<div class="sticky-progress"><div class="progress-fill" id="progressBar"></div></div>
+<button class="back-top" id="backTop" onclick="window.scrollTo({top:0,behavior:'smooth'})">↑</button>
+<!-- HEADER -->
+<header class="site-header">
+<div class="header-inner">
+<div class="header-badge">المستوى الثاني</div>
+<h1 class="header-title">التراكيب اللغوية ٢</h1>
+<p class="header-subtitle">ورقة المراجعة الشاملة للدروس ١ – ٢٥</p>
+<div class="header-ornament">❖ ✦ ❖ ✦ ❖</div>
+</div>
+</header>
+<!-- TABLE OF CONTENTS -->
+<nav class="toc-section">
+<h2>📚 فهرس الدروس — انقر للانتقال المباشر</h2>
+<div class="toc-grid">
+<a class="toc-item" href="#l1"><span class="toc-num">١</span> أسماء الإشارة</a>
+<a class="toc-item" href="#l2"><span class="toc-num">٢</span> أدوات الاستفهام</a>
+<a class="toc-item" href="#l3"><span class="toc-num">٣</span> المفرد والمثنى والجمع</a>
+<a class="toc-item" href="#l4"><span class="toc-num">٤</span> إعراب الاسم</a>
+<a class="toc-item" href="#l5"><span class="toc-num">٥</span> حروف الجر</a>
+<a class="toc-item" href="#l6"><span class="toc-num">٦</span> حروف المعاني</a>
+<a class="toc-item" href="#l7"><span class="toc-num">٧</span> أنواع الخبر</a>
+<a class="toc-item" href="#l8"><span class="toc-num">٨</span> التركيب الوصفي والإضافي</a>
+<a class="toc-item" href="#l9"><span class="toc-num">٩</span> الظرف</a>
+<a class="toc-item" href="#l10"><span class="toc-num">١٠</span> الجملة الفعلية</a>
+<a class="toc-item" href="#l11"><span class="toc-num">١١</span> مطابقة الفعل للفاعل</a>
+<a class="toc-item" href="#l12"><span class="toc-num">١٢</span> الأمر والنهي</a>
+<a class="toc-item" href="#l13"><span class="toc-num">١٣</span> تصريف المضارع والأمر</a>
+<a class="toc-item" href="#l14"><span class="toc-num">١٤</span> حرفا الاستقبال</a>
+<a class="toc-item" href="#l15"><span class="toc-num">١٥</span> أدوات النفي</a>
+<a class="toc-item" href="#l16"><span class="toc-num">١٦</span> البناء والإعراب</a>
+<a class="toc-item" href="#l17"><span class="toc-num">١٧</span> علامات الإعراب الفرعية</a>
+<a class="toc-item" href="#l18"><span class="toc-num">١٨</span> كان وأخواتها</a>
+<a class="toc-item" href="#l19"><span class="toc-num">١٩</span> إنَّ وأخواتها</a>
+<a class="toc-item" href="#l20"><span class="toc-num">٢٠</span> الأسماء الخمسة</a>
+<a class="toc-item" href="#l21"><span class="toc-num">٢١</span> الأفعال الخمسة</a>
+<a class="toc-item" href="#l22"><span class="toc-num">٢٢</span> الأفعال الصحيحة</a>
+<a class="toc-item" href="#l23a"><span class="toc-num">٢٣أ</span> إسناد الأفعال الصحيحة</a>
+<a class="toc-item" href="#l23b"><span class="toc-num">٢٣ب</span> إسناد الأفعال المعتلة</a>
+<a class="toc-item" href="#l24"><span class="toc-num">٢٤</span> الجملة الحالية</a>
+<a class="toc-item" href="#l25"><span class="toc-num">٢٥</span> الفعل المبني للمجهول</a>
+</div>
+</nav>
+<main class="main-content">
+<!-- ============================================================ -->
+<!-- LESSON 1 -->
+<!-- ============================================================ -->
+<article class="lesson-card" id="l1">
+<div class="lesson-header">
+<div class="lesson-num-badge">١</div>
+<div class="lesson-title-wrap">
+<div class="lesson-num-text">الدَّرْسُ الْأَوَّلُ</div>
+<h2 class="lesson-title">أَسْمَاءُ الْإِشَارَةِ</h2>
+</div>
+</div>
+<div class="lesson-body">
+<div class="section-block">
+<h3 class="section-title"><span class="icon">📖</span> إِضَاءَةٌ</h3>
+<div class="def-box">
+        أَسْمَاءُ الْإِشَارَةِ كَلِمَاتٌ تُسْتَخْدَمُ لِلْإِشَارَةِ إِلَى شَيْءٍ قَرِيبٍ أَوْ بَعِيدٍ. تَتَغَيَّرُ بِحَسَبِ
+        <strong>الْجِنْسِ</strong> (مُذَكَّر / مُؤَنَّث) وَ<strong>الْعَدَدِ</strong> (مُفْرَد / مُثَنَّى / جَمْع) وَ<strong>الْمَسَافَةِ</strong> (قَرِيب / بَعِيد).
+      </div>
+</div>
+<div class="section-block">
+<h3 class="section-title"><span class="icon">📊</span> جَدْوَلُ أَسْمَاءِ الْإِشَارَةِ</h3>
+<div class="decl-container">
+<table class="arabic-table">
+<thead>
+<tr>
+<th>الْعَدَدُ</th>
+<th>الْجِنْسُ</th>
+<th>قَرِيبٌ</th>
+<th>بَعِيدٌ</th>
+<th>الْمَعْنَى</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="highlight-cell">مُفْرَدٌ</td>
+<td>مُذَكَّرٌ</td>
+<td class="highlight-cell">هَذَا</td>
+<td>ذَلِكَ</td>
+<td>اسْمُ إِشَارَةٍ لِلْمُذَكَّرِ الْمُفْرَدِ</td>
+</tr>
+<tr>
+<td class="highlight-cell">مُفْرَدٌ</td>
+<td>مُؤَنَّثٌ</td>
+<td class="highlight-cell">هَذِهِ</td>
+<td>تِلْكَ</td>
+<td>اسْمُ إِشَارَةٍ لِلْمُفْرَدَةِ الْمُؤَنَّثَةِ</td>
+</tr>
+<tr>
+<td class="highlight-cell">مُثَنَّى</td>
+<td>مُذَكَّرٌ</td>
+<td class="highlight-cell">هَذَانِ / هَذَيْنِ</td>
+<td>ذَانِكَ / ذَيْنِكَ</td>
+<td>اسْمُ إِشَارَةٍ لِلْمُذَكَّرِ الْمُثَنَّى الْقَرِيبِ</td>
+</tr>
+<tr>
+<td class="highlight-cell">مُثَنَّى</td>
+<td>مُؤَنَّثٌ</td>
+<td class="highlight-cell">هَاتَانِ / هَاتَيْنِ</td>
+<td>تَانِكَ / تَيْنِكَ</td>
+<td>اسْمُ إِشَارَةٍ لِلْمُؤَنَّثِ الْمُثَنَّى الْقَرِيبِ</td>
+</tr>
+<tr>
+<td class="highlight-cell">جَمْعٌ</td>
+<td>مُذَكَّرٌ + مُؤَنَّثٌ</td>
+<td class="highlight-cell">هَؤُلَاءِ</td>
+<td>أُولَئِكَ</td>
+<td>اسْمُ إِشَارَةٍ لِلْجَمْعِ</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+<div class="section-block">
+<h3 class="section-title"><span class="icon">⚡</span> قَوَاعِدُ مُهِمَّةٌ</h3>
+<div class="rule-grid">
+<div class="rule-card">
+<div class="rule-head">الْمُثَنَّى الْمُذَكَّرُ فِي الرَّفْعِ</div>
+          يُسْتَخْدَمُ <strong>هَذَانِ</strong> عِنْدَ الرَّفْعِ.<br/>
+          مِثَالٌ: <em>هَذَانِ طَالِبَانِ مُجْتَهِدَانِ.</em>
+</div>
+<div class="rule-card">
+<div class="rule-head">الْمُثَنَّى الْمُذَكَّرُ فِي النَّصْبِ وَالْجَرِّ</div>
+          يُسْتَخْدَمُ <strong>هَذَيْنِ</strong> عِنْدَ النَّصْبِ وَالْجَرِّ.<br/>
+          مِثَالٌ: <em>رَأَيْتُ هَذَيْنِ الطَّالِبَيْنِ.</em>
+</div>
+<div class="rule-card">
+<div class="rule-head">الْمُثَنَّى الْمُؤَنَّثُ فِي الرَّفْعِ</div>
+          يُسْتَخْدَمُ <strong>هَاتَانِ</strong> عِنْدَ الرَّفْعِ.<br/>
+          مِثَالٌ: <em>هَاتَانِ طَالِبَتَانِ مُجْتَهِدَتَانِ.</em>
+</div>
+<div class="rule-card">
+<div class="rule-head">تَنْبِيهٌ: مُقَارَنَةُ الْمُفْرَدِ وَالْمُثَنَّى</div>
+          يُفَضَّلُ مُقَارَنَةُ «هَذَانِ/هَاتَانِ» مَعَ «هَذَا/هَذِهِ» لِمُلَاحَظَةِ الْفَرْقِ بَيْنَ الْمُفْرَدِ وَالْمُثَنَّى.
+        </div>
+</div>
+</div>
+<div class="section-block">
+<h3 class="section-title"><span class="icon">💬</span> أَمْثِلَةٌ</h3>
+<div class="examples-row">
+<span class="example-pill">هَذَا كِتَابٌ جَدِيدٌ</span>
+<span class="example-pill gold">هَذِهِ سَيَّارَةٌ كَبِيرَةٌ</span>
+<span class="example-pill">هَذَانِ مَسْجِدَانِ</span>
+<span class="example-pill teal">هَاتَانِ طَالِبَتَانِ</span>
+<span class="example-pill">هَؤُلَاءِ أَصْدِقَائِي</span>
+<span class="example-pill gold">ذَلِكَ بَيْتٌ جَمِيلٌ</span>
+<span class="example-pill teal">أُولَئِكَ طُلَّابٌ مُجْتَهِدُونَ</span>
+</div>
+</div>
+<div class="quiz-section">
+<div class="quiz-title">تَدْرِيبَاتٌ وَتَمَارِينُ</div>
+<ul class="quiz-list">
+<!-- Q1: MCQ -->
+<li>
+<div style="width:100%"><div class="exercise-prompt">«.............. كِتَابَانِ عَلَى الطَّاوِلَةِ.»</div><button class="show-answer-btn" onclick="toggleAnswer(this)">اعرض الإجابة</button><div class="quiz-answer">✅ <strong>هَذَانِ</strong> — مُثَنَّى مُذَكَّرٌ قَرِيبٌ فِي حَالَةِ الرَّفْعِ (فَاعِلٌ).</div></div>
+</li>
+<!-- Q2: True/False -->
+<li>
+<div style="width:100%"><div class="exercise-prompt">صَحِّحِ الْعِبَارَةَ عِنْدَ الْخَطَأِ: «رَأَيْتُ هَذَانِ الرَّجُلَيْنِ.»</div><button class="show-answer-btn" onclick="toggleAnswer(this)">اعرض الإجابة</button><div class="quiz-answer">❌ خَطَأٌ — الصَّوَابُ: <strong>رَأَيْتُ هَذَيْنِ الرَّجُلَيْنِ</strong>، لِأَنَّ النَّصْبَ يَسْتَلْزِمُ الْيَاءَ (هَذَيْنِ).</div></div>
+</li>
+<!-- Q3: fill blank -->
+<li>
+<div style="width:100%">
+<strong>أَشِرْ بِاسْمِ الْإِشَارَةِ الْمُنَاسِبِ:</strong> «.............. طَالِبَتَانِ مُجْتَهِدَتَانِ (بَعِيدَتَانِ).»
+            <br/><button class="show-answer-btn" onclick="toggleAnswer(this)">اعرض الإجابة</button>
+<div class="quiz-answer">✅ <strong>تَانِكَ</strong> — مُثَنَّى مُؤَنَّثٌ بَعِيدٌ فِي حَالَةِ الرَّفْعِ.</div>
+</div>
+</li>
+<!-- Q4: compose -->
+<li>
+<div style="width:100%">
+<strong>كَوِّنْ جُمْلَةً مُفِيدَةً:</strong> هَؤُلَاءِ + مُهَنْدِسُونَ
+            <br/><button class="show-answer-btn" onclick="toggleAnswer(this)">اعرض الإجابة</button>
+<div class="quiz-answer">✅ <strong>هَؤُلَاءِ مُهَنْدِسُونَ مَاهِرُونَ.</strong></div>
+</div>
+</li>
+<!-- Q5: transform -->
+<li>
+<div style="width:100%">
+<strong>حَوِّلْ إِلَى الْبَعِيدِ:</strong> «هَذَا مَسْجِدٌ كَبِيرٌ.»
+            <br/><button class="show-answer-btn" onclick="toggleAnswer(this)">اعرض الإجابة</button>
+<div class="quiz-answer">✅ <strong>ذَلِكَ مَسْجِدٌ كَبِيرٌ.</strong></div>
+</div>
+</li>
+<!-- Q6: error correction -->
+<li>
+<div style="width:100%">
+<strong>صَحِّحِ الْخَطَأَ:</strong> «سَلَّمْتُ عَلَى هَاتَانِ الطَّالِبَتَيْنِ.»
+            <br/><button class="show-answer-btn" onclick="toggleAnswer(this)">اعرض الإجابة</button>
+<div class="quiz-answer">✅ <strong>سَلَّمْتُ عَلَى هَاتَيْنِ الطَّالِبَتَيْنِ.</strong> — الْجَرُّ بَعْدَ (عَلَى) يَسْتَلْزِمُ (هَاتَيْنِ).</div>
+</div>
+</li>
+</ul>
+</div>
+</div>
+</article>
+<!-- ============================================================ -->
+<!-- LESSON 2 -->
+<!-- ============================================================ -->
+<article class="lesson-card" id="l2">
+<div class="lesson-header">
+<div class="lesson-num-badge">٢</div>
+<div class="lesson-title-wrap">
+<div class="lesson-num-text">الدَّرْسُ الثَّانِي</div>
+<h2 class="lesson-title">أَدَوَاتُ الِاسْتِفْهَامِ</h2>
+</div>
+</div>
+<div class="lesson-body">
+<div class="section-block">
+<h3 class="section-title"><span class="icon">📖</span> إِضَاءَةٌ</h3>
+<div class="def-box">
+        أَدَوَاتُ الِاسْتِفْهَامِ كَلِمَاتٌ تُسْتَخْدَمُ لِطَرْحِ الْأَسْئِلَةِ. كُلٌّ مِنْهَا يُسْتَعْمَلُ فِي سِيَاقٍ مُعَيَّنٍ، وَلِكُلٍّ مِنْهَا مَعْنىً مُحَدَّدٌ لَا يَنُوبُ عَنْهُ غَيْرُهُ.
+      </div>
+</div>
+<div class="section-block">
+<h3 class="section-title"><span class="icon">📊</span> جَدْوَلُ أَدَوَاتِ الِاسْتِفْهَامِ</h3>
+<div class="decl-container">
+<table class="arabic-table">
+<thead>
+<tr><th>الْأَدَاةُ</th><th>الِاسْتِخْدَامُ</th><th>مِثَالٌ</th></tr>
+</thead>
+<tbody>
+<tr><td class="highlight-cell">مَنْ؟</td><td>لِلشَّخْصِ الْعَاقِلِ</td><td>مَنْ هَذَا؟ — هَذَا طَالِبٌ.</td></tr>
+<tr><td class="highlight-cell">مَا / مَاذَا؟</td><td>لِغَيْرِ الْعَاقِلِ وَالْأَشْيَاءِ</td><td>مَا هَذَا؟ — هَذَا كِتَابٌ.</td></tr>
+<tr><td class="highlight-cell">مَتَى؟</td><td>لِلسُّؤَالِ عَنِ الزَّمَنِ</td><td>مَتَى تَذْهَبُ؟</td></tr>
+<tr><td class="highlight-cell">أَيْنَ؟</td><td>لِلسُّؤَالِ عَنِ الْمَكَانِ</td><td>أَيْنَ مَكْتَبُ الْمُدِيرِ؟</td></tr>
+<tr><td class="highlight-cell">كَيْفَ؟</td><td>لِلسُّؤَالِ عَنِ الْحَالِ</td><td>كَيْفَ حَالُكَ؟</td></tr>
+<tr><td class="highlight-cell">كَمْ؟</td><td>لِلسُّؤَالِ عَنِ الْعَدَدِ</td><td>كَمْ كِتَابًا عِنْدَكَ؟</td></tr>
+<tr><td class="highlight-cell">لِمَاذَا؟</td><td>لِلسُّؤَالِ عَنِ السَّبَبِ</td><td>لِمَاذَا تَأَخَّرْتَ؟</td></tr>
+<tr><td class="highlight-cell">أَيُّ؟</td><td>لِلِاخْتِيَارِ</td><td>أَيَّ كِتَابٍ تُحِبُّ؟</td></tr>
+<tr><td class="highlight-cell">هَلْ / أَ؟</td><td>لِلسُّؤَالِ بِنَعَمْ أَوْ لَا</td><td>هَلْ أَنْتَ طَالِبٌ؟</td></tr>
+</tbody>
+</table>
+</div>
+</div>
+<div class="section-block">
+<h3 class="section-title"><span class="icon">⚠️</span> الْفَرْقُ بَيْنَ مَا وَمَاذَا</h3>
+<div class="two-col">
+<div class="note-box">
+<span class="note-label">مَا</span>
+          تُسْتَخْدَمُ قَبْلَ <strong>الِاسْمِ</strong>: مَا اسْمُكَ؟ / مَا مِهْنَتُكَ؟
+        </div>
+<div class="note-box">
+<span class="note-label">مَاذَا</span>
+          تُسْتَخْدَمُ قَبْلَ <strong>الْفِعْلِ</strong>: مَاذَا تَفْعَلُ؟ / مَاذَا أَكَلْتَ؟
+        </div>
+</div>
+</div>
+<div class="quiz-section">
+<div class="quiz-title">تَدْرِيبَاتٌ وَتَمَارِينُ</div>
+<ul class="quiz-list">
+<!-- Q1 MCQ -->
+<li>
+<div style="width:100%"><div class="exercise-prompt">«.............. تَبْدَأُ الْمُحَاضَرَةُ؟» (الْجَوَابُ: فِي السَّاعَةِ التَّاسِعَةِ)</div><button class="show-answer-btn" onclick="toggleAnswer(this)">اعرض الإجابة</button><div class="quiz-answer">✅ <strong>مَتَى</strong> — لِأَنَّ الْجَوَابَ زَمَانٌ.</div></div>
+</li>
+<!-- Q2 MCQ -->
+<li>
+<div style="width:100%"><div class="exercise-prompt">«.............. مَكْتَبُ الْمُدِيرِ؟» (الْجَوَابُ: فِي الطَّابِقِ الثَّالِثِ)</div><button class="show-answer-btn" onclick="toggleAnswer(this)">اعرض الإجابة</button><div class="quiz-answer">✅ <strong>أَيْنَ</strong> — لِأَنَّ الْجَوَابَ مَكَانٌ.</div></div>
+</li>
+<!-- Q3 -->
+<li>
+<div style="width:100%">
+<strong>ضَعْ سُؤَالًا مُنَاسِبًا:</strong> الْجَوَابُ → «عِنْدِي ثَلَاثَةُ إِخْوَةٍ.»
+            <br/><button class="show-answer-btn" onclick="toggleAnswer(this)">اعرض الإجابة</button>
+<div class="quiz-answer">✅ <strong>كَمْ أَخًا عِنْدَكَ؟</strong></div>
+</div>
+</li>
+<!-- Q4 -->
+<li>
+<div style="width:100%">
+<strong>ضَعْ سُؤَالًا مُنَاسِبًا:</strong> الْجَوَابُ → «أَنَا بِخَيْرٍ، شُكْرًا.»
+            <br/><button class="show-answer-btn" onclick="toggleAnswer(this)">اعرض الإجابة</button>
+<div class="quiz-answer">✅ <strong>كَيْفَ حَالُكَ؟</strong></div>
+</div>
+</li>
+<!-- Q5 TF -->
+<li>
+<div style="width:100%"><div class="exercise-prompt">صَحِّحِ الْعِبَارَةَ عِنْدَ الْخَطَأِ: جُمْلَةُ «مَا تَدْرُسُ فِي الْجَامِعَةِ؟»</div><button class="show-answer-btn" onclick="toggleAnswer(this)">اعرض الإجابة</button><div class="quiz-answer">❌ خَطَأٌ — الصَّوَابُ: <strong>مَاذَا تَدْرُسُ؟</strong> لِأَنَّ (مَاذَا) تَأْتِي قَبْلَ الْفِعْلِ، وَ(مَا) قَبْلَ الِاسْمِ.</div></div>
+</li>
+<!-- Q6 -->
+<li>
+<div style="width:100%">
+<strong>كَوِّنْ جُمْلَةً اسْتِفْهَامِيَّةً:</strong> اسْأَلْ عَنِ السَّبَبِ.
+            <br/><button class="show-answer-btn" onclick="toggleAnswer(this)">اعرض الإجابة</button>
+<div class="quiz-answer">✅ <strong>لِمَاذَا تَأَخَّرْتَ عَنِ الدَّرْسِ؟</strong></div>
+</div>
+</li>
+</ul>
+</div>
+</div>
+</article>
+<!-- ============================================================ -->
+<!-- LESSON 3 -->
+<!-- ============================================================ -->
+<article class="lesson-card" id="l3">
+<div class="lesson-header">
+<div class="lesson-num-badge">٣</div>
+<div class="lesson-title-wrap">
+<div class="lesson-num-text">الدَّرْسُ الثَّالِثُ</div>
+<h2 class="lesson-title">الْمُفْرَدُ وَالْمُثَنَّى وَالْجَمْعُ</h2>
+</div>
+</div>
+<div class="lesson-body">
+<div class="section-block">
+<h3 class="section-title"><span class="icon">📖</span> إِضَاءَةٌ</h3>
+<div class="def-box">
+<strong>وَاحِدٌ = مُفْرَدٌ.</strong><br/>
+<strong>اثْنَانِ = مُثَنَّى (ان / يْن).</strong><br/>
+<strong>ثَلَاثَةٌ فَأَكْثَرُ = جَمْعٌ</strong> (مُذَكَّرٌ سَالِمٌ / مُؤَنَّثٌ سَالِمٌ / تَكْسِيرٌ).
+      </div>
+</div>
+<div class="section-block">
+<h3 class="section-title"><span class="icon">📊</span> أَمْثِلَةٌ مِنَ الْكِتَابِ</h3>
+<div class="decl-container">
+<table class="arabic-table">
+<thead>
+<tr><th>الْمُفْرَدُ</th><th>الْمُثَنَّى (رَفْعٌ)</th><th>الْمُثَنَّى (نَصْبٌ/جَرٌّ)</th><th>نَوْعُ الْجَمْعِ</th><th>الْجَمْعُ</th></tr>
+</thead>
+<tbody>
+<tr>
+<td>مُسْلِمٌ</td>
+<td class="highlight-cell">مُسْلِمَانِ</td>
+<td class="highlight-cell">مُسْلِمَيْنِ</td>
+<td>جَمْعُ مُذَكَّرٍ سَالِمٌ</td>
+<td>مُسْلِمُونَ / مُسْلِمِينَ</td>
+</tr>
+<tr>
+<td>مُعَلِّمَةٌ</td>
+<td class="highlight-cell">مُعَلِّمَتَانِ</td>
+<td class="highlight-cell">مُعَلِّمَتَيْنِ</td>
+<td>جَمْعُ مُؤَنَّثٍ سَالِمٌ</td>
+<td>مُعَلِّمَاتٌ</td>
+</tr>
+<tr>
+<td>طَالِبٌ</td>
+<td class="highlight-cell">طَالِبَانِ</td>
+<td class="highlight-cell">طَالِبَيْنِ</td>
+<td>جَمْعُ تَكْسِيرٍ</td>
+<td>طُلَّابٌ</td>
+</tr>
+<tr>
+<td>كِتَابٌ</td>
+<td class="highlight-cell">كِتَابَانِ</td>
+<td class="highlight-cell">كِتَابَيْنِ</td>
+<td>جَمْعُ تَكْسِيرٍ</td>
+<td>كُتُبٌ</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+<div class="section-block">
+<h3 class="section-title"><span class="icon">⚡</span> كَيْفِيَّةُ تَكْوِينِ الْمُثَنَّى وَالْجَمْعِ</h3>
+<div class="rule-grid">
+<div class="rule-card">
+<div class="rule-head">الْمُثَنَّى الْمُذَكَّرُ</div>
+          نُضِيفُ إِلَى الْمُفْرَدِ: <strong>ـانِ</strong> (رَفْعٌ) أَوْ <strong>ـيْنِ</strong> (نَصْبٌ/جَرٌّ)<br/>
+          مُسْلِمٌ ← <strong>مُسْلِمَانِ / مُسْلِمَيْنِ</strong>
+</div>
+<div class="rule-card">
+<div class="rule-head">جَمْعُ الْمُذَكَّرِ السَّالِمُ</div>
+          نُضِيفُ: <strong>ـونَ</strong> (رَفْعٌ) أَوْ <strong>ـينَ</strong> (نَصْبٌ/جَرٌّ)<br/>
+          مُسْلِمٌ ← <strong>مُسْلِمُونَ / مُسْلِمِينَ</strong>
+</div>
+<div class="rule-card">
+<div class="rule-head">جَمْعُ الْمُؤَنَّثِ السَّالِمُ</div>
+          نُضِيفُ: <strong>ـاتٌ</strong> (رَفْعٌ) / <strong>ـاتٍ</strong> (جَرٌّ/نَصْبٌ)<br/>
+          مُعَلِّمَةٌ ← <strong>مُعَلِّمَاتٌ / مُعَلِّمَاتٍ</strong>
+</div>
+<div class="rule-card">
+<div class="rule-head">جَمْعُ التَّكْسِيرِ</div>
+          يَتَغَيَّرُ بِنَاءُ الْكَلِمَةِ بِالْكُلِّيَّةِ:<br/>
+          طَالِبٌ ← <strong>طُلَّابٌ</strong><br/>
+          كِتَابٌ ← <strong>كُتُبٌ</strong>
+</div>
+</div>
+</div>
+<div class="quiz-section">
+<div class="quiz-title">تَدْرِيبَاتٌ وَتَمَارِينُ</div>
+<ul class="quiz-list">
+<li><div style="width:100%"><strong>حَوِّلْ إِلَى الْمُثَنَّى:</strong> «جَاءَ الْمُهَنْدِسُ.»
+        <br/><button class="show-answer-btn" onclick="toggleAnswer(this)">اعرض الإجابة</button>
+<div class="quiz-answer">✅ <strong>جَاءَ الْمُهَنْدِسَانِ.</strong></div></div></li>
+<li><div style="width:100%"><div class="exercise-prompt">جَمْعُ «مُعَلِّمَةٌ» هُوَ:</div><button class="show-answer-btn" onclick="toggleAnswer(this)">اعرض الإجابة</button><div class="quiz-answer">✅ <strong>مُعَلِّمَاتٌ</strong> — جَمْعُ مُؤَنَّثٍ سَالِمٌ.</div></div></li>
+<li><div style="width:100%"><strong>اشْتِقَّ:</strong> اجْمَعْ جَمْعَ مُذَكَّرٍ سَالِمٍ: مُسَافِرٌ ← ............
+        <br/><button class="show-answer-btn" onclick="toggleAnswer(this)">اعرض الإجابة</button>
+<div class="quiz-answer">✅ <strong>مُسَافِرُونَ</strong> (رَفْعٌ) / <strong>مُسَافِرِينَ</strong> (نَصْبٌ/جَرٌّ)</div></div></li>
+<li><div style="width:100%"><div class="exercise-prompt">صَحِّحِ الْعِبَارَةَ عِنْدَ الْخَطَأِ: الْمُثَنَّى يُبْنَى بِإِضَافَةِ (ون/ين) إِلَى الْمُفْرَدِ.</div><button class="show-answer-btn" onclick="toggleAnswer(this)">اعرض الإجابة</button><div class="quiz-answer">❌ خَطَأٌ — (ون/ين) لِجَمْعِ الْمُذَكَّرِ السَّالِمِ. أَمَّا الْمُثَنَّى فَيُبْنَى بِإِضَافَةِ <strong>(ان/ين)</strong>.</div></div></li>
+<li><div style="width:100%"><strong>حَوِّلْ إِلَى الْجَمْعِ:</strong> «ذَهَبَتِ الطَّالِبَةُ.»
+        <br/><button class="show-answer-btn" onclick="toggleAnswer(this)">اعرض الإجابة</button>
+<div class="quiz-answer">✅ <strong>ذَهَبَتِ الطَّالِبَاتُ.</strong></div></div></li>
+</ul>
+</div>
+</div>
+</article>
+<!-- ============================================================ -->
+<!-- LESSON 4 -->
+<!-- ============================================================ -->
+<article class="lesson-card" id="l4">
+<div class="lesson-header">
+<div class="lesson-num-badge">٤</div>
+<div class="lesson-title-wrap">
+<div class="lesson-num-text">الدَّرْسُ الرَّابِعُ</div>
+<h2 class="lesson-title">إِعْرَابُ الِاسْمِ</h2>
+</div>
+</div>
+<div class="lesson-body">
+<div class="section-block">
+<h3 class="section-title"><span class="icon">📖</span> الِاسْمُ الْمُفْرَدُ</h3>
+<div class="def-box">
+        يُرْفَعُ الِاسْمُ الْمُفْرَدُ بِالضَّمَّةِ: جَاءَ الطَّالِبُ<br/>
+        يُنْصَبُ الِاسْمُ الْمُفْرَدُ بِالْفَتْحَةِ: رَأَيْتُ طَالِبًا<br/>
+        يُجَرُّ الِاسْمُ الْمُفْرَدُ بِالْكَسْرَةِ: سَلَّمْتُ عَلَى الْمُعَلِّمِ
+      </div>
+</div>
+<div class="section-block">
+<h3 class="section-title"><span class="icon">📖</span> الْمُثَنَّى</h3>
+<div class="def-box">
+        يُرْفَعُ الِاسْمُ الْمُثَنَّى بِالْأَلِفِ: جَاءَ الطَّالِبَانِ<br/>
+        يُنْصَبُ الِاسْمُ الْمُثَنَّى بِالْيَاءِ: رَأَيْتُ طَالِبَيْنِ<br/>
+        يُجَرُّ الِاسْمُ الْمُثَنَّى بِالْيَاءِ: سَلَّمْتُ عَلَى الطَّالِبَيْنِ
+      </div>
+</div>
+<div class="section-block">
+<h3 class="section-title"><span class="icon">📖</span> جَمْعُ الْمُؤَنَّثِ السَّالِمُ</h3>
+<div class="def-box">
+        يُرْفَعُ جَمْعُ الْمُؤَنَّثِ السَّالِمُ بِالضَّمَّةِ: جَاءَتِ الْمُعَلِّمَاتُ<br/>
+        يُنْصَبُ جَمْعُ الْمُؤَنَّثِ السَّالِمُ بِالْكَسْرَةِ: رَأَيْتُ الْمُعَلِّمَاتِ<br/>
+        يُجَرُّ جَمْعُ الْمُؤَنَّثِ السَّالِمُ بِالْكَسْرَةِ: جَاءَتِ الطَّالِبَةُ مَعَ الْمُعَلِّمَاتِ
+      </div>
+</div>
+<div class="section-block">
+<h3 class="section-title"><span class="icon">📊</span> جَدْوَلُ عَلَامَاتِ الْإِعْرَابِ الْأَصْلِيَّةِ</h3>
+<div class="decl-container">
+<table class="arabic-table">
+<thead>
+<tr><th>النَّوْعُ</th><th><span class="tag marfoo3">رَفْعٌ</span></th><th><span class="tag mansoob">نَصْبٌ</span></th><th><span class="tag majroor">جَرٌّ</span></th></tr>
+</thead>
+<tbody>
+<tr><td class="highlight-cell">الْمُفْرَدُ</td><td>الضَّمَّةُ ـُ</td><td>الْفَتْحَةُ ـَ</td><td>الْكَسْرَةُ ـِ</td></tr>
+<tr><td class="highlight-cell">الْمُثَنَّى</td><td>الْأَلِفُ <strong>ـانِ</strong></td><td>الْيَاءُ <strong>ـيْنِ</strong></td><td>الْيَاءُ <strong>ـيْنِ</strong></td></tr>
+<tr><td class="highlight-cell">جَمْعُ مُذَكَّرٍ سَالِمٌ</td><td>الْوَاوُ <strong>ـونَ</strong></td><td>الْيَاءُ <strong>ـينَ</strong></td><td>الْيَاءُ <strong>ـينَ</strong></td></tr>
+<tr><td class="highlight-cell">جَمْعُ مُؤَنَّثٍ سَالِمٌ</td><td>الضَّمَّةُ <strong>ـاتٌ</strong></td><td>الْكَسْرَةُ <strong>ـاتٍ</strong></td><td>الْكَسْرَةُ <strong>ـاتٍ</strong></td></tr>
+<tr><td class="highlight-cell">جَمْعُ التَّكْسِيرِ</td><td>الضَّمَّةُ ـُ</td><td>الْفَتْحَةُ ـَ</td><td>الْكَسْرَةُ ـِ</td></tr>
+</tbody>
+</table>
+</div>
+</div>
+<div class="quiz-section">
+<div class="quiz-title">تَدْرِيبَاتٌ وَتَمَارِينُ</div>
+<ul class="quiz-list">
+<li><div style="width:100%"><strong>حَدِّدِ الْإِعْرَابَ:</strong> «جَاءَ <u>الطَّالِبَانِ</u> إِلَى الْفَصْلِ.»
+        <br/><button class="show-answer-btn" onclick="toggleAnswer(this)">اعرض الإجابة</button>
+<div class="quiz-answer">✅ <strong>الطَّالِبَانِ</strong>: فَاعِلٌ مَرْفُوعٌ وَعَلَامَةُ رَفْعِهِ الْأَلِفُ لِأَنَّهُ مُثَنَّى.</div></div></li>
+<li><div style="width:100%"><div class="exercise-prompt">عَلَامَةُ رَفْعِ جَمْعِ الْمُؤَنَّثِ السَّالِمِ هِيَ:</div><button class="show-answer-btn" onclick="toggleAnswer(this)">اعرض الإجابة</button><div class="quiz-answer">✅ <strong>الضَّمَّةُ</strong> — جَمْعُ الْمُؤَنَّثِ السَّالِمُ يُرْفَعُ بِالضَّمَّةِ: جَاءَتِ الْمُعَلِّمَاتُ.</div></div></li>
+<li><div style="width:100%"><strong>أَعْرِبْ:</strong> «رَأَيْتُ <u>الْمُعَلِّمِينَ</u> فِي الْمَدْرَسَةِ.»
+        <br/><button class="show-answer-btn" onclick="toggleAnswer(this)">اعرض الإجابة</button>
+<div class="quiz-answer">✅ <strong>الْمُعَلِّمِينَ</strong>: مَفْعُولٌ بِهِ مَنْصُوبٌ وَعَلَامَةُ نَصْبِهِ الْيَاءُ لِأَنَّهُ جَمْعُ مُذَكَّرٍ سَالِمٌ.</div></div></li>
+<li><div style="width:100%"><div class="exercise-prompt">صَحِّحِ الْعِبَارَةَ عِنْدَ الْخَطَأِ: عَلَامَةُ نَصْبِ جَمْعِ الْمُؤَنَّثِ السَّالِمِ هِيَ الْفَتْحَةُ.</div><button class="show-answer-btn" onclick="toggleAnswer(this)">اعرض الإجابة</button><div class="quiz-answer">❌ خَطَأٌ — عَلَامَةُ نَصْبِ جَمْعِ الْمُؤَنَّثِ السَّالِمِ هِيَ <strong>الْكَسْرَةُ</strong>. مِثَالٌ: رَأَيْتُ الْمُعَلِّمَاتِ.</div></div></li>
+<li><div style="width:100%"><strong>ضَعْ فِي الْفَرَاغِ الصِّيغَةَ الصَّحِيحَةَ:</strong> «أَنَا مِنَ .............. (مُهَنْدِسٌ).»
+        <br/><button class="show-answer-btn" onclick="toggleAnswer(this)">اعرض الإجابة</button>
+<div class="quiz-answer">✅ مِنَ <strong>الْمُهَنْدِسِينَ</strong> — بَعْدَ حَرْفِ الْجَرِّ يُجَرُّ، وَعَلَامَةُ جَرِّهِ الْيَاءُ لِأَنَّهُ جَمْعُ مُذَكَّرٍ سَالِمٌ.</div></div></li>
+</ul>
+</div>
+</div>
+</article>
+<!-- ============================================================ -->
+<!-- LESSON 5 -->
+<!-- ============================================================ -->
+<article class="lesson-card" id="l5">
+<div class="lesson-header">
+<div class="lesson-num-badge">٥</div>
+<div class="lesson-title-wrap">
+<div class="lesson-num-text">الدَّرْسُ الْخَامِسُ</div>
+<h2 class="lesson-title">حُرُوفُ الْجَرِّ</h2>
+</div>
+</div>
+<div class="lesson-body">
+<div class="section-block">
+<h3 class="section-title"><span class="icon">📖</span> إِضَاءَةٌ</h3>
+<div class="def-box">
+        حُرُوفُ الْجَرِّ فِي اللُّغَةِ الْعَرَبِيَّةِ كَثِيرَةٌ، لَكِنْ هُنَاكَ مَجْمُوعَةٌ تُعَدُّ مِنْ أَشْيَعِ الْحُرُوفِ وَأَكْثَرِهَا اسْتِخْدَامًا. الِاسْمُ الْوَاقِعُ بَعْدَ حَرْفِ الْجَرِّ يُعْرَبُ اسْمًا <span class="tag majroor">مَجْرُورًا</span> بِحَرْفِ الْجَرِّ.
+      </div>
+</div>
+<div class="section-block">
+<h3 class="section-title"><span class="icon">📊</span> أَهَمُّ حُرُوفِ الْجَرِّ وَمَعَانِيهَا</h3>
+<div class="decl-container">
+<table class="arabic-table">
+<thead>
+<tr><th>الْحَرْفُ</th><th>الْمَعْنَى</th><th>مِثَالٌ</th></tr>
+</thead>
+<tbody>
+<tr><td class="highlight-cell">مِنْ</td><td>ابْتِدَاءُ الْغَايَةِ</td><td>خَرَجْتُ <strong>مِنَ</strong> الْبَيْتِ.</td></tr>
+<tr><td class="highlight-cell">إِلَى</td><td>انْتِهَاءُ الْغَايَةِ</td><td>ذَهَبْتُ <strong>إِلَى</strong> الْمَدْرَسَةِ.</td></tr>
+<tr><td class="highlight-cell">عَنْ</td><td>الْمُجَاوَزَةُ أَوِ الْبَدَلُ</td><td>تَحَدَّثْتُ <strong>عَنِ</strong> الْعِلْمِ.</td></tr>
+<tr><td class="highlight-cell">عَلَى</td><td>الِاسْتِعْلَاءُ أَوِ الْمَجَازُ</td><td>جَلَسْتُ <strong>عَلَى</strong> الْكُرْسِيِّ.</td></tr>
+<tr><td class="highlight-cell">فِي</td><td>الظَّرْفِيَّةُ</td><td>الْكِتَابُ <strong>فِي</strong> الْحَقِيبَةِ.</td></tr>
+<tr><td class="highlight-cell">الْبَاءُ (بِـ)</td><td>الْإِلْصَاقُ وَالِاسْتِعَانَةُ أَوِ السَّبَبِيَّةُ</td><td>مَرَرْتُ <strong>بِ</strong>الْحَدِيقَةِ — كَتَبْتُ <strong>بِ</strong>الْقَلَمِ — اسْتَعَنْتُ <strong>بِ</strong>اللهِ.</td></tr>
+<tr><td class="highlight-cell">اللَّامُ (لِـ)</td><td>الْمِلْكُ أَوِ الِاخْتِصَاصُ</td><td>الْكِتَابُ <strong>لِـ</strong>لطَّالِبِ.</td></tr>
+<tr><td class="highlight-cell">مَعَ</td><td>الْمُصَاحَبَةُ</td><td>ذَهَبْتُ <strong>مَعَ</strong> صَدِيقِي.</td></tr>
+<tr><td class="highlight-cell">الْكَافُ (كَـ)</td><td>التَّشْبِيهُ</td><td>هُوَ <strong>كَـ</strong>الْأَسَدِ.</td></tr>
+</tbody>
+</table>
+</div>
+</div>
+<div class="quiz-section">
+<div class="quiz-title">تَدْرِيبَاتٌ وَتَمَارِينُ</div>
+<ul class="quiz-list">
+<li><div style="width:100%"><strong>أَكْمِلْ بِحَرْفِ جَرٍّ مُنَاسِبٍ:</strong> «أَذْهَبُ .............. الْمَسْجِدِ كُلَّ يَوْمٍ.»
+        <br/><button class="show-answer-btn" onclick="toggleAnswer(this)">اعرض الإجابة</button>
+<div class="quiz-answer">✅ <strong>إِلَى</strong> الْمَسْجِدِ — انْتِهَاءُ الْغَايَةِ.</div></div></li>
+<li><div style="width:100%"><div class="exercise-prompt">«الْكِتَابُ .............. الْحَقِيبَةِ.» أَيُّ حَرْفٍ يُنَاسِبُ؟</div><button class="show-answer-btn" onclick="toggleAnswer(this)">اعرض الإجابة</button><div class="quiz-answer">✅ <strong>فِي</strong> — الظَّرْفِيَّةُ: الْكِتَابُ فِي الْحَقِيبَةِ.</div></div></li>
+<li><div style="width:100%"><strong>مَا مَعْنَى حَرْفِ الْجَرِّ «مِنْ»؟</strong>
+<br/><button class="show-answer-btn" onclick="toggleAnswer(this)">اعرض الإجابة</button>
+<div class="quiz-answer">✅ <strong>ابْتِدَاءُ الْغَايَةِ</strong> — مِثَالٌ: خَرَجْتُ مِنَ الْبَيْتِ.</div></div></li>
+<li><div style="width:100%"><div class="exercise-prompt">صَحِّحِ الْعِبَارَةَ عِنْدَ الْخَطَأِ: «اللَّامُ» تُفِيدُ الْمُصَاحَبَةَ.</div><button class="show-answer-btn" onclick="toggleAnswer(this)">اعرض الإجابة</button><div class="quiz-answer">❌ خَطَأٌ — اللَّامُ تُفِيدُ <strong>الْمِلْكَ أَوِ الِاخْتِصَاصَ</strong>. أَمَّا <strong>مَعَ</strong> فَتُفِيدُ الْمُصَاحَبَةَ.</div></div></li>
+<li><div style="width:100%"><strong>كَوِّنْ جُمْلَةً:</strong> اسْتَخْدِمْ حَرْفَ الْجَرِّ «عَنْ» فِي جُمْلَةٍ مُفِيدَةٍ.
+        <br/><button class="show-answer-btn" onclick="toggleAnswer(this)">اعرض الإجابة</button>
+<div class="quiz-answer">✅ تَحَدَّثَ الطَّالِبُ <strong>عَنِ</strong> الْعِلْمِ. / سَأَلْتُ الْمُعَلِّمَ <strong>عَنِ</strong> الدَّرْسِ.</div></div></li>
+</ul>
+</div>
+</div>
+</article>
+<!-- ============================================================ -->
+<!-- LESSON 6 -->
+<!-- ============================================================ -->
+<article class="lesson-card" id="l6">
+<div class="lesson-header">
+<div class="lesson-num-badge">٦</div>
+<div class="lesson-title-wrap">
+<div class="lesson-num-text">الدَّرْسُ السَّادِسُ</div>
+<h2 class="lesson-title">حُرُوفُ الْعَطْفِ</h2>
+</div>
+</div>
+<div class="lesson-body">
+<div class="section-block">
+<h3 class="section-title"><span class="icon">📖</span> إِضَاءَةٌ</h3>
+<div class="def-box">
+        حُرُوفُ الْعَطْفِ تُسْتَعْمَلُ لِلرَّبْطِ بَيْنَ الْجُمَلِ وَالْكَلِمَاتِ، وَتَتَضَمَّنُ مَعْنىً يُرَاعَى السِّيَاقُ اللُّغَوِيُّ وَالْمَقَامِيُّ.
+      </div>
+</div>
+<div class="section-block">
+<h3 class="section-title"><span class="icon">📊</span> أَشْيَعُ حُرُوفِ الْعَطْفِ اسْتِخْدَامًا</h3>
+<div class="decl-container">
+<table class="arabic-table">
+<thead>
+<tr><th>الْحَرْفُ</th><th>الْمَعْنَى</th><th>مِثَالٌ</th></tr>
+</thead>
+<tbody>
+<tr><td class="highlight-cell">الْوَاوُ (وَ)</td><td>لِمُطْلَقِ الْجَمْعِ</td><td>جَاءَ خَالِدٌ <strong>وَ</strong>عَلِيٌّ.</td></tr>
+<tr><td class="highlight-cell">الْفَاءُ (فَـ)</td><td>لِلتَّرْتِيبِ وَالتَّعْقِيبِ</td><td>دَخَلَ الْمُعَلِّمُ <strong>فَـ</strong>الطُّلَّابُ.</td></tr>
+<tr><td class="highlight-cell">ثُمَّ</td><td>لِلتَّرْتِيبِ مَعَ التَّرَاخِي</td><td>سَافَرْتُ <strong>ثُمَّ</strong> عُدْتُ.</td></tr>
+<tr><td class="highlight-cell">أَوْ</td><td>لِلتَّخْيِيرِ أَوِ الشَّكِّ</td><td>اجْلِسْ <strong>أَوْ</strong> قِفْ.</td></tr>
+<tr><td class="highlight-cell">أَمْ</td><td>لِلتَّعْيِينِ بَعْدَ هَمْزَةِ الِاسْتِفْهَامِ</td><td>أَزَيْدٌ <strong>أَمْ</strong> عَمْرٌو؟</td></tr>
+</tbody>
+</table>
+</div>
+</div>
+<div class="quiz-section">
+<div class="quiz-title">تَدْرِيبَاتٌ وَتَمَارِينُ</div>
+<ul class="quiz-list">
+<li><div style="width:100%"><div class="exercise-prompt">«سَافَرْتُ .............. عُدْتُ» — مَا حَرْفُ الْعَطْفِ الَّذِي يُفِيدُ التَّرْتِيبَ مَعَ التَّرَاخِي؟</div><button class="show-answer-btn" onclick="toggleAnswer(this)">اعرض الإجابة</button><div class="quiz-answer">✅ <strong>ثُمَّ</strong> — لِلتَّرْتِيبِ مَعَ التَّرَاخِي: سَافَرْتُ ثُمَّ عُدْتُ.</div></div></li>
+<li><div style="width:100%"><strong>اِرْبِطِ الْجُمْلَتَيْنِ بِـ «ثُمَّ»:</strong> «دَخَلَ الطَّالِبُ.» + «جَلَسَ فِي مَقْعَدِهِ.»
+        <br/><button class="show-answer-btn" onclick="toggleAnswer(this)">اعرض الإجابة</button>
+<div class="quiz-answer">✅ <strong>دَخَلَ الطَّالِبُ ثُمَّ جَلَسَ فِي مَقْعَدِهِ.</strong></div></div></li>
+<li><div style="width:100%"><div class="exercise-prompt">صَحِّحِ الْعِبَارَةَ عِنْدَ الْخَطَأِ: «الْفَاءُ» تُفِيدُ التَّخْيِيرَ.</div><button class="show-answer-btn" onclick="toggleAnswer(this)">اعرض الإجابة</button><div class="quiz-answer">❌ خَطَأٌ — الْفَاءُ لِلتَّرْتِيبِ وَالتَّعْقِيبِ. أَمَّا <strong>أَوْ</strong> فَهِيَ لِلتَّخْيِيرِ.</div></div></li>
+<li><div style="width:100%"><strong>كَوِّنْ جُمْلَةً:</strong> اسْتَخْدِمْ «أَوْ» لِلتَّخْيِيرِ.
+        <br/><button class="show-answer-btn" onclick="toggleAnswer(this)">اعرض الإجابة</button>
+<div class="quiz-answer">✅ اشْرَبْ شَايًا <strong>أَوْ</strong> عَصِيرًا. / اقْرَأِ الْكِتَابَ <strong>أَوِ</strong> الْمَجَلَّةَ.</div></div></li>
+<li><div style="width:100%"><strong>أَكْمِلْ:</strong> «دَخَلَ الْمُعَلِّمُ .............. الطُّلَّابُ» — أَيُّ حَرْفٍ يُفِيدُ الدُّخُولَ الْمُتَتَابِعَ؟
+        <br/><button class="show-answer-btn" onclick="toggleAnswer(this)">اعرض الإجابة</button>
+<div class="quiz-answer">✅ دَخَلَ الْمُعَلِّمُ <strong>فَـ</strong>الطُّلَّابُ — الْفَاءُ لِلتَّرْتِيبِ وَالتَّعْقِيبِ.</div></div></li>
+</ul>
+</div>
+</div>
+</article>
+<!-- ============================================================ -->
+<!-- LESSON 7 -->
+<!-- ============================================================ -->
+<article class="lesson-card" id="l7">
+<div class="lesson-header">
+<div class="lesson-num-badge">٧</div>
+<div class="lesson-title-wrap">
+<div class="lesson-num-text">الدَّرْسُ السَّابِعُ</div>
+<h2 class="lesson-title">أَنْوَاعُ الْخَبَرِ</h2>
+</div>
+</div>
+<div class="lesson-body">
+<div class="section-block">
+<h3 class="section-title"><span class="icon">📖</span> إِضَاءَةٌ</h3>
+<div class="def-box">
+        الْخَبَرُ هُوَ الْجُزْءُ الَّذِي يُتِمُّ مَعْنَى الْجُمْلَةِ مَعَ الْمُبْتَدَإِ، وَيَأْخُذُ حُكْمَهُ فِي <span class="tag marfoo3">الرَّفْعِ</span> كَحُكْمِ الْمُبْتَدَإِ.
+      </div>
+</div>
+<div class="section-block">
+<h3 class="section-title"><span class="icon">📊</span> أَنْوَاعُ الْخَبَرِ</h3>
+<div class="rule-grid">
+<div class="rule-card">
+<div class="rule-head">١. الْخَبَرُ الْمُفْرَدُ</div>
+          كَلِمَةٌ مُفْرَدَةٌ مَرْفُوعَةٌ.<br/>
+          الْجَوُّ <strong>مُعْتَدِلٌ</strong>.<br/>
+          الطَّالِبَانِ <strong>غَائِبَانِ</strong>.<br/>
+          الْمُسْلِمُونَ <strong>صَائِمُونَ</strong>.
+        </div>
+<div class="rule-card">
+<div class="rule-head">٢. الْخَبَرُ جُمْلَةٌ فِعْلِيَّةٌ</div>
+          جُمْلَةٌ فِعْلِيَّةٌ تُخْبِرُ عَنِ الْمُبْتَدَإِ.<br/>
+          الطُّلَّابُ <strong>يَكْتُبُونَ الدَّرْسَ</strong>.
+        </div>
+<div class="rule-card">
+<div class="rule-head">٣. الْخَبَرُ جُمْلَةٌ اسْمِيَّةٌ</div>
+          جُمْلَةٌ اسْمِيَّةٌ، وَيُشْتَرَطُ وُجُودُ رَابِطٍ يَعُودُ عَلَى الْمُبْتَدَإِ.<br/>
+          الطَّالِبُ <strong>كِتَابُهُ جَدِيدٌ</strong>.
+        </div>
+<div class="rule-card">
+<div class="rule-head">٤. الْخَبَرُ شِبْهُ جُمْلَةٍ</div>
+          جَارٌّ وَمَجْرُورٌ أَوْ ظَرْفٌ.<br/>
+          الْمُعَلِّمُ <strong>فِي الصَّفِّ</strong>.<br/>
+          الْقَلَمُ <strong>فَوْقَ الْمَكْتَبِ</strong>.
+        </div>
+</div>
+</div>
+<div class="quiz-section">
+<div class="quiz-title">تَدْرِيبَاتٌ وَتَمَارِينُ</div>
+<ul class="quiz-list">
+<li><div style="width:100%"><strong>حَدِّدْ نَوْعَ الْخَبَرِ:</strong> «الْمُعَلِّمُ فِي الْفَصْلِ.»
+        <br/><button class="show-answer-btn" onclick="toggleAnswer(this)">اعرض الإجابة</button>
+<div class="quiz-answer">✅ الْخَبَرُ <strong>شِبْهُ جُمْلَةٍ</strong> (جَارٌّ وَمَجْرُورٌ): فِي الْفَصْلِ.</div></div></li>
+<li><div style="width:100%"><div class="exercise-prompt">«الطُّلَّابُ يَدْرُسُونَ بِجِدٍّ.» — نَوْعُ الْخَبَرِ:</div><button class="show-answer-btn" onclick="toggleAnswer(this)">اعرض الإجابة</button><div class="quiz-answer">✅ الْخَبَرُ <strong>جُمْلَةٌ فِعْلِيَّةٌ</strong>: يَدْرُسُونَ بِجِدٍّ.</div></div></li>
+<li><div style="width:100%"><strong>ضَعْ خَبَرًا مُنَاسِبًا:</strong> «الْمَسْجِدُ .............. »
+        <br/><button class="show-answer-btn" onclick="toggleAnswer(this)">اعرض الإجابة</button>
+<div class="quiz-answer">✅ الْمَسْجِدُ <strong>كَبِيرٌ</strong> (مُفْرَدٌ) / <strong>بَابُهُ مَفْتُوحٌ</strong> (جُمْلَةٌ اسْمِيَّةٌ) / <strong>قَرِيبٌ مِنَ الْبَيْتِ</strong> (شِبْهُ جُمْلَةٍ).</div></div></li>
+<li><div style="width:100%"><div class="exercise-prompt">صَحِّحِ الْعِبَارَةَ عِنْدَ الْخَطَأِ: الْخَبَرُ دَائِمًا كَلِمَةٌ مُفْرَدَةٌ.</div><button class="show-answer-btn" onclick="toggleAnswer(this)">اعرض الإجابة</button><div class="quiz-answer">❌ خَطَأٌ — لِلْخَبَرِ ثَلَاثَةُ أَنْوَاعٍ: <strong>مُفْرَدٌ</strong> وَ<strong>جُمْلَةٌ</strong> (فِعْلِيَّةٌ أَوِ اسْمِيَّةٌ) وَ<strong>شِبْهُ جُمْلَةٍ</strong>.</div></div></li>
+<li><div style="width:100%"><strong>حَدِّدِ الْخَبَرَ وَنَوْعَهُ:</strong> «الطَّالِبُ كِتَابُهُ جَدِيدٌ.»
+        <br/><button class="show-answer-btn" onclick="toggleAnswer(this)">اعرض الإجابة</button>
+<div class="quiz-answer">✅ الْخَبَرُ: <strong>كِتَابُهُ جَدِيدٌ</strong> — جُمْلَةٌ اسْمِيَّةٌ. وَالرَّابِطُ: ضَمِيرُ «هُ» الَّذِي يَعُودُ عَلَى الْمُبْتَدَإِ (الطَّالِبُ).</div></div></li>
+</ul>
+</div>
+</div>
+</article>
+<!-- ============================================================ -->
+<!-- LESSON 8 -->
+<!-- ============================================================ -->
+<article class="lesson-card" id="l8">
+<div class="lesson-header">
+<div class="lesson-num-badge">٨</div>
+<div class="lesson-title-wrap">
+<div class="lesson-num-text">الدَّرْسُ الثَّامِنُ</div>
+<h2 class="lesson-title">التَّرْكِيبُ الْوَصْفِيُّ وَالْإِضَافِيُّ</h2>
+</div>
+</div>
+<div class="lesson-body">
+<div class="section-block">
+<h3 class="section-title"><span class="icon">📖</span> التَّرْكِيبُ الْوَصْفِيُّ</h3>
+<div class="def-box">
+        يَتَكَوَّنُ مِنْ كَلِمَتَيْنِ، الثَّانِيَةُ تَصِفُ الْأُولَى. مِثَالٌ: طَالِبٌ مُجْتَهِدٌ — مَدِينَةٌ جَمِيلَةٌ.<br/>
+        يُسَمَّى الْأَوَّلُ <strong>مَنْعُوتًا</strong> وَالثَّانِي <strong>نَعْتًا</strong>.
+      </div>
+</div>
+<div class="section-block">
+<h3 class="section-title"><span class="icon">⚡</span> النَّعْتُ يُوَافِقُ الْمَنْعُوتَ فِي ثَلَاثَةِ أَشْيَاءَ</h3>
+<div class="rule-grid">
+<div class="rule-card">
+<div class="rule-head">١. التَّذْكِيرُ وَالتَّأْنِيثُ</div>
+          كِتَابٌ <strong>جَدِيدٌ</strong> — حَقِيبَةٌ <strong>جَدِيدَةٌ</strong>
+</div>
+<div class="rule-card">
+<div class="rule-head">٢. الْإِفْرَادُ وَالتَّثْنِيَةُ وَالْجَمْعُ</div>
+          طَالِبٌ <strong>مُسْلِمٌ</strong> — طَالِبَانِ <strong>مُسْلِمَانِ</strong> — طُلَّابٌ <strong>مُسْلِمُونَ</strong>
+</div>
+<div class="rule-card">
+<div class="rule-head">٣. التَّعْرِيفُ وَالتَّنْكِيرُ</div>
+          الْمَبْنَى <strong>الْقَدِيمُ</strong> — مَبْنىً <strong>قَدِيمٌ</strong>
+</div>
+<div class="rule-card">
+<div class="rule-head">تَنْبِيهٌ مُهِمٌّ</div>
+          الْجُمْلَةُ الِاسْمِيَّةُ (الْمَكَانُ وَاسِعٌ) تَخْتَلِفُ عَنِ التَّرْكِيبِ الْوَصْفِيِّ (مَكَانٌ وَاسِعٌ)؛ لِأَنَّ الْأُولَى جُمْلَةٌ تَامَّةٌ وَالثَّانِيَةُ عِبَارَةٌ نَاقِصَةٌ.
+        </div>
+</div>
+</div>
+<div class="section-block">
+<h3 class="section-title"><span class="icon">📖</span> التَّرْكِيبُ الْإِضَافِيُّ</h3>
+<div class="def-box">
+        يَتَأَلَّفُ مِنَ اسْمَيْنِ مِنْ غَيْرِ أَدَاةِ رَبْطٍ بَيْنَهُمَا. الِاسْمُ الثَّانِي يُتِمُّ الْأَوَّلَ فِي الْمَعْنَى.<br/>
+        يُسَمَّى الْأَوَّلُ <strong>مُضَافًا</strong> وَالثَّانِي <strong>مُضَافًا إِلَيْهِ</strong>.<br/>
+        يُعْرَبُ الْمُضَافُ حَسَبَ مَوْقِعِهِ مِنَ الْجُمْلَةِ، أَمَّا الْمُضَافُ إِلَيْهِ فَمَجْرُورٌ دَائِمًا.<br/><br/>
+        جَاءَ طَالِبُ الْعِلْمِ — رَأَيْتُ طَالِبَ الْعِلْمِ — سَلَّمْتُ عَلَى طَالِبِ الْعِلْمِ
+      </div>
+</div>
+<div class="quiz-section">
+<div class="quiz-title">تَدْرِيبَاتٌ وَتَمَارِينُ</div>
+<ul class="quiz-list">
+<li><div style="width:100%"><strong>أَنْشِئْ تَرْكِيبًا وَصْفِيًّا:</strong> طَالِبَةٌ + مُجْتَهِدَةٌ (مَجْرُورَةٌ)
+        <br/><button class="show-answer-btn" onclick="toggleAnswer(this)">اعرض الإجابة</button>
+<div class="quiz-answer">✅ <strong>طَالِبَةٍ مُجْتَهِدَةٍ</strong> — النَّعْتُ يَتْبَعُ الْمَنْعُوتَ فِي الْإِعْرَابِ.</div></div></li>
+<li><div style="width:100%"><strong>أَنْشِئْ تَرْكِيبًا إِضَافِيًّا:</strong> بَابٌ + الْمَسْجِدُ
+        <br/><button class="show-answer-btn" onclick="toggleAnswer(this)">اعرض الإجابة</button>
+<div class="quiz-answer">✅ <strong>بَابُ الْمَسْجِدِ</strong> — الْأَوَّلُ مُضَافٌ، الثَّانِي مُضَافٌ إِلَيْهِ مَجْرُورٌ.</div></div></li>
+<li><div style="width:100%"><div class="exercise-prompt">فِي «كِتَابُ الطَّالِبِ»، «الطَّالِبِ» تُعْرَبُ:</div><button class="show-answer-btn" onclick="toggleAnswer(this)">اعرض الإجابة</button><div class="quiz-answer">✅ <strong>مُضَافٌ إِلَيْهِ مَجْرُورٌ</strong> — الْمُضَافُ إِلَيْهِ مَجْرُورٌ دَائِمًا.</div></div></li>
+<li><div style="width:100%"><strong>صَحِّحِ الْخَطَأَ:</strong> «قَرَأْتُ كِتَابٌ مُفِيدٌ.»
+        <br/><button class="show-answer-btn" onclick="toggleAnswer(this)">اعرض الإجابة</button>
+<div class="quiz-answer">✅ <strong>قَرَأْتُ كِتَابًا مُفِيدًا.</strong> — الْمَفْعُولُ بِهِ مَنْصُوبٌ، وَالنَّعْتُ يَتْبَعُهُ فِي النَّصْبِ.</div></div></li>
+<li><div style="width:100%"><div class="exercise-prompt">صَحِّحِ الْعِبَارَةَ عِنْدَ الْخَطَأِ: «طَالِبَانِ مُسْلِمَانِ» تَرْكِيبٌ وَصْفِيٌّ صَحِيحٌ.</div><button class="show-answer-btn" onclick="toggleAnswer(this)">اعرض الإجابة</button><div class="quiz-answer">✅ صَوَابٌ — النَّعْتُ (مُسْلِمَانِ) وَافَقَ الْمَنْعُوتَ (طَالِبَانِ) فِي التَّثْنِيَةِ وَالتَّذْكِيرِ وَالتَّنْكِيرِ.</div></div></li>
+</ul>
+</div>
+</div>
+</article>
+<!-- ============================================================ -->
+<!-- LESSON 9 -->
+<!-- ============================================================ -->
+<article class="lesson-card" id="l9">
+<div class="lesson-header">
+<div class="lesson-num-badge">٩</div>
+<div class="lesson-title-wrap">
+<div class="lesson-num-text">الدَّرْسُ التَّاسِعُ</div>
+<h2 class="lesson-title">الظَّرْفُ</h2>
+</div>
+</div>
+<div class="lesson-body">
+<div class="section-block">
+<h3 class="section-title"><span class="icon">📖</span> إِضَاءَةٌ</h3>
+<div class="def-box">
+        الظَّرْفُ اسْمٌ <span class="tag mansoob">مَنْصُوبٌ</span> يَدُلُّ عَلَى زَمَانِ وُقُوعِ الْحَدَثِ أَوْ مَكَانِهِ.<br/>
+        يَنْقَسِمُ الظَّرْفُ مِنْ حَيْثُ الدَّلَالَةِ إِلَى: <strong>ظَرْفِ زَمَانٍ</strong> وَ<strong>ظَرْفِ مَكَانٍ</strong>.
+      </div>
+</div>
+<div class="section-block">
+<h3 class="section-title"><span class="icon">📊</span> أَنْوَاعُ الظَّرْفِ</h3>
+<div class="two-col">
+<div>
+<h4 style="color:var(--navy);margin-bottom:10px;font-size:1rem;">⏰ ظَرْفُ الزَّمَانِ — يُجِيبُ عَنْ (مَتَى؟)</h4>
+<div class="note-box" style="margin-bottom:10px">مِثَالٌ: سَافَرَ زَيْدٌ <strong>الْيَوْمَ</strong>.</div>
+<div class="examples-row">
+<span class="example-pill">الْيَوْمَ</span>
+<span class="example-pill gold">أَمْسِ</span>
+<span class="example-pill">مُنْذُ</span>
+<span class="example-pill teal">غَدًا</span>
+<span class="example-pill">اللَّيْلَةَ</span>
+<span class="example-pill gold">بُكْرَةً</span>
+<span class="example-pill">حِينًا</span>
+<span class="example-pill teal">وَقْتًا</span>
+<span class="example-pill">أَمَدًا</span>
+<span class="example-pill gold">أَبَدًا</span>
+<span class="example-pill">مَسَاءً</span>
+<span class="example-pill teal">صَبَاحًا</span>
+</div>
+</div>
+<div>
+<h4 style="color:var(--navy);margin-bottom:10px;font-size:1rem;">📍 ظَرْفُ الْمَكَانِ — يُجِيبُ عَنْ (أَيْنَ؟)</h4>
+<div class="note-box" style="margin-bottom:10px">مِثَالٌ: جَلَسَ الطَّالِبُ <strong>أَمَامَ</strong> الْمُعَلِّمِ.</div>
+<div class="examples-row">
+<span class="example-pill">أَمَامَ</span>
+<span class="example-pill gold">بَيْنَ</span>
+<span class="example-pill">خَلْفَ</span>
+<span class="example-pill teal">وَرَاءَ</span>
+<span class="example-pill">فَوْقَ</span>
+<span class="example-pill gold">تَحْتَ</span>
+<span class="example-pill">عِنْدَ</span>
+<span class="example-pill teal">يَمِينَ</span>
+<span class="example-pill">شِمَالَ</span>
+<span class="example-pill gold">يَسَارَ</span>
+<span class="example-pill">ثَمَّ</span>
+<span class="example-pill teal">هُنَا</span>
+</div>
+</div>
+</div>
+</div>
+<div class="quiz-section">
+<div class="quiz-title">تَدْرِيبَاتٌ وَتَمَارِينُ</div>
+<ul class="quiz-list">
+<li><div style="width:100%"><strong>أَكْمِلْ بِظَرْفِ مَكَانٍ مُنَاسِبٍ:</strong> «الْمَكْتَبَةُ .............. الْمَسْجِدِ.»
+        <br/><button class="show-answer-btn" onclick="toggleAnswer(this)">اعرض الإجابة</button>
+<div class="quiz-answer">✅ <strong>أَمَامَ</strong> أَوْ <strong>خَلْفَ</strong> أَوْ <strong>بِجَانِبِ</strong> الْمَسْجِدِ.</div></div></li>
+<li><div style="width:100%"><div class="exercise-prompt">«ذَهَبْتُ أَمْسِ إِلَى الطَّبِيبِ.» — «أَمْسِ» هُوَ:</div><button class="show-answer-btn" onclick="toggleAnswer(this)">اعرض الإجابة</button><div class="quiz-answer">✅ <strong>ظَرْفُ زَمَانٍ</strong> — يُجِيبُ عَنْ (مَتَى؟) وَهُوَ مَنْصُوبٌ.</div></div></li>
+<li><div style="width:100%"><strong>حَدِّدِ الظَّرْفَ وَنَوْعَهُ:</strong> «جَلَسَ الطَّالِبُ أَمَامَ الْمُعَلِّمِ.»
+        <br/><button class="show-answer-btn" onclick="toggleAnswer(this)">اعرض الإجابة</button>
+<div class="quiz-answer">✅ <strong>أَمَامَ</strong> — ظَرْفُ مَكَانٍ مَنْصُوبٌ، يُجِيبُ عَنْ (أَيْنَ؟).</div></div></li>
+<li><div style="width:100%"><div class="exercise-prompt">صَحِّحِ الْعِبَارَةَ عِنْدَ الْخَطَأِ: «فَوْقَ» ظَرْفُ زَمَانٍ.</div><button class="show-answer-btn" onclick="toggleAnswer(this)">اعرض الإجابة</button><div class="quiz-answer">❌ خَطَأٌ — <strong>فَوْقَ</strong> ظَرْفُ <strong>مَكَانٍ</strong>، لَا زَمَانٍ.</div></div></li>
+</ul>
+</div>
+</div>
+</article>
+<!-- ============================================================ -->
+<!-- LESSON 10 -->
+<!-- ============================================================ -->
+<article class="lesson-card" id="l10">
+<div class="lesson-header">
+<div class="lesson-num-badge">١٠</div>
+<div class="lesson-title-wrap">
+<div class="lesson-num-text">الدَّرْسُ الْعَاشِرُ</div>
+<h2 class="lesson-title">الْجُمْلَةُ الْفِعْلِيَّةُ</h2>
+</div>
+</div>
+<div class="lesson-body">
+<div class="section-block">
+<h3 class="section-title"><span class="icon">📖</span> إِضَاءَةٌ</h3>
+<div class="def-box">
+        الْجُمْلَةُ الْفِعْلِيَّةُ تَبْدَأُ بِفِعْلٍ، وَتَدُلُّ عَلَى حُدُوثِ عَمَلٍ فِي زَمَنٍ مُعَيَّنٍ.<br/>
+        وَتَتَكَوَّنُ غَالِبًا مِنْ <strong>فِعْلٍ وَفَاعِلٍ</strong> وَقَدْ يَأْتِي بَعْدَهُمَا <strong>مَفْعُولٌ بِهِ</strong>.<br/><br/>
+        مِثَالٌ: حَضَرَ الْغَائِبُونَ. (حَضَرَ: فِعْلٌ، الْغَائِبُونَ: فَاعِلٌ)<br/>
+        مِثَالٌ: صَامَ الْمُسْلِمُ رَمَضَانَ. (صَامَ: فِعْلٌ، الْمُسْلِمُ: فَاعِلٌ، رَمَضَانَ: مَفْعُولٌ بِهِ)
+      </div>
+</div>
+<div class="section-block">
+<h3 class="section-title"><span class="icon">📊</span> الْأَفْعَالُ ثَلَاثَةٌ</h3>
+<div class="decl-container">
+<table class="arabic-table">
+<thead>
+<tr><th>نَوْعُ الْفِعْلِ</th><th>الْمَعْنَى</th><th>مِثَالٌ</th></tr>
+</thead>
+<tbody>
+<tr>
+<td class="highlight-cell">١. مَاضٍ</td>
+<td>يَدُلُّ عَلَى حَدَثٍ وَقَعَ فِي الْمَاضِي</td>
+<td><strong>دَرَسَ</strong> صَدِيقِي فِي مَعْهَدِ تَعْلِيمِ اللُّغَةِ الْعَرَبِيَّةِ.</td>
+</tr>
+<tr>
+<td class="highlight-cell">٢. مُضَارِعٌ</td>
+<td>يَدُلُّ عَلَى حَدَثٍ يَقَعُ الْآنَ أَوْ فِي الْمُسْتَقْبَلِ</td>
+<td><strong>يَدْرُسُ</strong> صَدِيقِي فِي مَعْهَدِ تَعْلِيمِ اللُّغَةِ الْعَرَبِيَّةِ.</td>
+</tr>
+<tr>
+<td class="highlight-cell">٣. أَمْرٌ</td>
+<td>يُسْتَعْمَلُ لِطَلَبِ الْفِعْلِ أَوِ الْحَثِّ عَلَيْهِ</td>
+<td><strong>اُدْرُسْ</strong> فِي مَعْهَدِ تَعْلِيمِ اللُّغَةِ الْعَرَبِيَّةِ.</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+<div class="quiz-section">
+<div class="quiz-title">تَدْرِيبَاتٌ وَتَمَارِينُ</div>
+<ul class="quiz-list">
+<li><div style="width:100%"><strong>حَدِّدِ الْفَاعِلَ وَالْمَفْعُولَ بِهِ:</strong> «أَكَلَ الطِّفْلُ التُّفَّاحَةَ.»
+        <br/><button class="show-answer-btn" onclick="toggleAnswer(this)">اعرض الإجابة</button>
+<div class="quiz-answer">✅ الْفَاعِلُ: <strong>الطِّفْلُ</strong> (مَرْفُوعٌ) — الْمَفْعُولُ بِهِ: <strong>التُّفَّاحَةَ</strong> (مَنْصُوبٌ).</div></div></li>
+<li><div style="width:100%"><div class="exercise-prompt">«اِذْهَبْ إِلَى الْمَسْجِدِ» — نَوْعُ الْفِعْلِ:</div><button class="show-answer-btn" onclick="toggleAnswer(this)">اعرض الإجابة</button><div class="quiz-answer">✅ <strong>أَمْرٌ</strong> — يُسْتَعْمَلُ لِطَلَبِ الْفِعْلِ.</div></div></li>
+<li><div style="width:100%"><strong>حَوِّلْ إِلَى الْمَاضِي:</strong> «يَكْتُبُ الطَّالِبُ الدَّرْسَ.»
+        <br/><button class="show-answer-btn" onclick="toggleAnswer(this)">اعرض الإجابة</button>
+<div class="quiz-answer">✅ <strong>كَتَبَ الطَّالِبُ الدَّرْسَ.</strong></div></div></li>
+<li><div style="width:100%"><div class="exercise-prompt">صَحِّحِ الْعِبَارَةَ عِنْدَ الْخَطَأِ: الْفَاعِلُ فِي الْجُمْلَةِ الْفِعْلِيَّةِ مَنْصُوبٌ دَائِمًا.</div><button class="show-answer-btn" onclick="toggleAnswer(this)">اعرض الإجابة</button><div class="quiz-answer">❌ خَطَأٌ — الْفَاعِلُ <strong>مَرْفُوعٌ</strong> دَائِمًا. أَمَّا الْمَنْصُوبُ فَهُوَ الْمَفْعُولُ بِهِ.</div></div></li>
+<li><div style="width:100%"><strong>حَوِّلْ إِلَى الْمُضَارِعِ:</strong> «حَضَرَ الْغَائِبُونَ.»
+        <br/><button class="show-answer-btn" onclick="toggleAnswer(this)">اعرض الإجابة</button>
+<div class="quiz-answer">✅ <strong>يَحْضُرُ الْغَائِبُونَ.</strong></div></div></li>
+</ul>
+</div>
+</div>
+</article>
+<!-- ============================================================ -->
+<!-- LESSON 11 -->
+<!-- ============================================================ -->
+<article class="lesson-card" id="l11">
+<div class="lesson-header">
+<div class="lesson-num-badge">١١</div>
+<div class="lesson-title-wrap">
+<div class="lesson-num-text">الدَّرْسُ الْحَادِي عَشَرَ</div>
+<h2 class="lesson-title">مُطَابَقَةُ الْفِعْلِ لِلْفَاعِلِ</h2>
+</div>
+</div>
+<div class="lesson-body">
+<div class="section-block">
+<h3 class="section-title"><span class="icon">📖</span> الْقَاعِدَةُ الْأَسَاسِيَّةُ</h3>
+<div class="def-box">
+        يُطَابِقُ الْفِعْلُ فَاعِلَهُ فِي <strong>الْجِنْسِ فَقَطْ</strong> (مُذَكَّر/مُؤَنَّث) عِنْدَ التَّقْدِيمِ. أَمَّا فِي الْعَدَدِ فَالْفِعْلُ الْمُتَقَدِّمُ يَبْقَى مُفْرَدًا دَائِمًا.
+      </div>
+</div>
+<div class="section-block">
+<h3 class="section-title"><span class="icon">📊</span> جَدْوَلُ مُطَابَقَةِ الْفِعْلِ</h3>
+<div class="decl-container">
+<table class="arabic-table">
+<thead>
+<tr><th>الْفَاعِلُ</th><th>الْفِعْلُ الْمَاضِي</th><th>الْفِعْلُ الْمُضَارِعُ</th></tr>
+</thead>
+<tbody>
+<tr><td>مُفْرَدٌ مُذَكَّرٌ</td><td class="highlight-cell">ذَهَبَ</td><td class="highlight-cell">يَذْهَبُ</td></tr>
+<tr><td>مُفْرَدٌ مُؤَنَّثٌ</td><td class="highlight-cell">ذَهَبَتْ</td><td class="highlight-cell">تَذْهَبُ</td></tr>
+<tr><td>مُثَنَّى مُذَكَّرٌ (بَعْدَ الْفِعْلِ)</td><td>ذَهَبَ الطَّالِبَانِ</td><td>يَذْهَبُ الطَّالِبَانِ</td></tr>
+<tr><td>مُثَنَّى مُؤَنَّثٌ (بَعْدَ الْفِعْلِ)</td><td>ذَهَبَتِ الطَّالِبَتَانِ</td><td>تَذْهَبُ الطَّالِبَتَانِ</td></tr>
+<tr><td>جَمْعٌ مُذَكَّرٌ (بَعْدَ الْفِعْلِ)</td><td>ذَهَبَ الطُّلَّابُ</td><td>يَذْهَبُ الطُّلَّابُ</td></tr>
+<tr><td>جَمْعٌ مُؤَنَّثٌ (بَعْدَ الْفِعْلِ)</td><td>ذَهَبَتِ الطَّالِبَاتُ</td><td>تَذْهَبُ الطَّالِبَاتُ</td></tr>
+</tbody>
+</table>
+</div>
+</div>
+<div class="note-box important" style="margin-top:16px">
+<span class="note-label red">⚠️ قَاعِدَةٌ مُهِمَّةٌ جِدًّا</span>
+      إِذَا <strong>تَقَدَّمَ الْفِعْلُ</strong> عَلَى الْفَاعِلِ: الْفِعْلُ مُفْرَدٌ دَائِمًا (يُطَابِقُ فِي الْجِنْسِ فَقَطْ).<br/>
+      ذَهَبَ الطُّلَّابُ. ← الْفِعْلُ مُفْرَدٌ مُذَكَّرٌ وَالْفَاعِلُ جَمْعٌ مُذَكَّرٌ.<br/>
+      ذَهَبَتِ الطَّالِبَاتُ. ← الْفِعْلُ مُفْرَدٌ مُؤَنَّثٌ وَالْفَاعِلُ جَمْعٌ مُؤَنَّثٌ.
+    </div>
+<div class="quiz-section">
+<div class="quiz-title">تَدْرِيبَاتٌ وَتَمَارِينُ</div>
+<ul class="quiz-list">
+<li><div style="width:100%"><div class="exercise-prompt">«.............. الطَّالِبَتَانِ إِلَى الْمَكْتَبَةِ.»</div><button class="show-answer-btn" onclick="toggleAnswer(this)">اعرض الإجابة</button><div class="quiz-answer">✅ <strong>ذَهَبَتِ</strong> الطَّالِبَتَانِ — الْفِعْلُ الْمُتَقَدِّمُ مُفْرَدٌ مُؤَنَّثٌ (يُطَابِقُ فِي الْجِنْسِ فَقَطْ).</div></div></li>
+<li><div style="width:100%"><strong>صَحِّحِ الْخَطَأَ:</strong> «جَاءُوا الْمُعَلِّمُونَ الْجُدُدُ.»
+        <br/><button class="show-answer-btn" onclick="toggleAnswer(this)">اعرض الإجابة</button>
+<div class="quiz-answer">✅ <strong>جَاءَ الْمُعَلِّمُونَ الْجُدُدُ.</strong> — الْفِعْلُ الْمُتَقَدِّمُ يَبْقَى مُفْرَدًا.</div></div></li>
+<li><div style="width:100%"><div class="exercise-prompt">صَحِّحِ الْعِبَارَةَ عِنْدَ الْخَطَأِ: «حَضَرَتِ الطَّالِبَاتُ»</div><button class="show-answer-btn" onclick="toggleAnswer(this)">اعرض الإجابة</button><div class="quiz-answer">✅ صَوَابٌ — الْفِعْلُ (حَضَرَتِ) مُفْرَدٌ مُؤَنَّثٌ يُطَابِقُ الْفَاعِلَ (الطَّالِبَاتُ) فِي الْجِنْسِ فَقَطْ.</div></div></li>
+<li><div style="width:100%"><strong>حَوِّلِ الْفَاعِلَ إِلَى الْمُؤَنَّثِ:</strong> «ذَهَبَ الطُّلَّابُ.»
+        <br/><button class="show-answer-btn" onclick="toggleAnswer(this)">اعرض الإجابة</button>
+<div class="quiz-answer">✅ <strong>ذَهَبَتِ الطَّالِبَاتُ.</strong></div></div></li>
+</ul>
+</div>
+</div>
+</article>
+<!-- ============================================================ -->
+<!-- LESSON 12 -->
+<!-- ============================================================ -->
+<article class="lesson-card" id="l12">
+<div class="lesson-header">
+<div class="lesson-num-badge">١٢</div>
+<div class="lesson-title-wrap">
+<div class="lesson-num-text">الدَّرْسُ الثَّانِي عَشَرَ</div>
+<h2 class="lesson-title">أُسْلُوبَا الْأَمْرِ وَالنَّهْيِ</h2>
+</div>
+</div>
+<div class="lesson-body">
+<div class="section-block">
+<h3 class="section-title"><span class="icon">📖</span> إِضَاءَةٌ</h3>
+<div class="def-box">
+        إِذَا طَلَبْتَ مِنَ الْمُخَاطَبِ الْقِيَامَ بِعَمَلٍ مَا، اسْتَخْدَمْتَ <strong>فِعْلَ الْأَمْرِ</strong>، وَتَكُونُ الْجُمْلَةُ أُسْلُوبَ أَمْرٍ.<br/>
+        أَمَّا إِذَا طَلَبْتَ مِنَ الْمُخَاطَبِ الِامْتِنَاعَ عَنْ عَمَلٍ مَا، اسْتَخْدَمْتَ الْفِعْلَ الْمُضَارِعَ الْمَسْبُوقَ بِـ«لَا» النَّاهِيَةِ، وَتَكُونُ الْجُمْلَةُ أُسْلُوبَ نَهْيٍ.
+      </div>
+</div>
+<div class="section-block">
+<h3 class="section-title"><span class="icon">📊</span> النَّهْيُ — عَلَامَاتُ الْجَزْمِ</h3>
+<div class="rule-grid">
+<div class="rule-card">
+<div class="rule-head">السُّكُونُ</div>
+          لَا تَكْتُبْ — لَا تَضْحَكْ — لَا تَتَأَخَّرْ
+        </div>
+<div class="rule-card">
+<div class="rule-head">حَذْفُ النُّونِ</div>
+          لَا تَكْتُبُوا — لَا تَضْحَكُوا — لَا تَتَأَخَّرُوا<br/>
+          لَا تَكْتُبِي — لَا تَضْحَكِي — لَا تَتَأَخَّرِي<br/>
+          لَا تَكْتُبَا — لَا تَضْحَكَا — لَا تَتَأَخَّرَا
+        </div>
+<div class="rule-card">
+<div class="rule-head">حَذْفُ حَرْفِ الْعِلَّةِ</div>
+          لَا تَدْعُ إِلَى الشَّرِّ<br/>
+          لَا تُلْقِ الْأَذَى فِي الطَّرِيقِ<br/>
+          لَا تَمْشِ فِي طَرِيقِ السَّيَّارَاتِ
+        </div>
+</div>
+</div>
+<div class="section-block">
+<h3 class="section-title"><span class="icon">📊</span> الْأَمْرُ — يُبْنَى عَلَى مَا يُجْزَمُ بِهِ مُضَارِعُهُ</h3>
+<div class="rule-grid">
+<div class="rule-card">
+<div class="rule-head">السُّكُونُ</div>
+          اُكْتُبْ — اِضْحَكْ — تَأَخَّرْ
+        </div>
+<div class="rule-card">
+<div class="rule-head">حَذْفُ حَرْفِ الْعِلَّةِ</div>
+          اُدْعُ إِلَى الْخَيْرِ<br/>
+          أَلْقِ الْأَوْرَاقَ فِي السَّلَّةِ<br/>
+          اِمْشِ إِلَى الْمَسْجِدِ النَّبَوِيِّ
+        </div>
+<div class="rule-card">
+<div class="rule-head">حَذْفُ النُّونِ</div>
+          اُكْتُبَا — اُكْتُبُوا — اُكْتُبِي
+        </div>
+</div>
+</div>
+<div class="section-block">
+<h3 class="section-title"><span class="icon">📊</span> جَدْوَلُ تَصْرِيفِ الْأَمْرِ وَالنَّهْيِ</h3>
+<div class="decl-container">
+<table class="arabic-table">
+<thead>
+<tr><th>الضَّمِيرُ</th><th>الْأَمْرُ (اُدْرُسْ)</th><th>النَّهْيُ</th></tr>
+</thead>
+<tbody>
+<tr><td>أَنْتَ</td><td class="highlight-cell">اُدْرُسْ</td><td class="highlight-cell">لَا تَدْرُسْ</td></tr>
+<tr><td>أَنْتِ</td><td class="highlight-cell">اُدْرُسِي</td><td class="highlight-cell">لَا تَدْرُسِي</td></tr>
+<tr><td>أَنْتُمَا</td><td class="highlight-cell">اُدْرُسَا</td><td class="highlight-cell">لَا تَدْرُسَا</td></tr>
+<tr><td>أَنْتُمْ</td><td class="highlight-cell">اُدْرُسُوا</td><td class="highlight-cell">لَا تَدْرُسُوا</td></tr>
+<tr><td>أَنْتُنَّ</td><td class="highlight-cell">اُدْرُسْنَ</td><td class="highlight-cell">لَا تَدْرُسْنَ</td></tr>
+</tbody>
+</table>
+</div>
+</div>
+<div class="quiz-section">
+<div class="quiz-title">تَدْرِيبَاتٌ وَتَمَارِينُ</div>
+<ul class="quiz-list">
+<!-- تدريب من الكتاب - اختيار فعل الأمر المناسب -->
+<li>
+<div style="width:100%"><div class="exercise-prompt">تَدْرِيبٌ (١٢) مِنَ الْكِتَابِ — «.............. إِلَى قِسْمِ الْمَبِيعَاتِ مِنْ هَذَا الْبَابِ.»</div><button class="show-answer-btn" onclick="toggleAnswer(this)">اعرض الإجابة</button><div class="quiz-answer">✅ <strong>اذْهَبْ</strong> — أَمْرٌ لِلْمُفْرَدِ الْمُذَكَّرِ.</div></div>
+</li>
+<!-- تدريب 12 الثاني -->
+<li>
+<div style="width:100%"><div class="exercise-prompt">تَدْرِيبٌ (١٢) — «أَنْتُمَا .............. الِاخْتِبَارَ قَبْلَ أَنْ يَبْدَأَ.»</div><button class="show-answer-btn" onclick="toggleAnswer(this)">اعرض الإجابة</button><div class="quiz-answer">✅ <strong>اسْتَعِدَّا</strong> — أَمْرٌ لِلْمُثَنَّى (أَنْتُمَا)، بِحَذْفِ النُّونِ.</div></div>
+</li>
+<!-- تدريب 13 من الكتاب -->
+<li>
+<div style="width:100%">
+<strong>تَدْرِيبٌ (١٣) مِنَ الْكِتَابِ — اِخْتَرِ الصَّوَابَ مِنَ الْقَائِمَةِ:</strong>
+            (شَارِكْ — اطلُبِي — ارْفَعُوا — قَدِّمْنَ)<br/><br/>
+            «.............. فِي بَرَامِجِ الْجَامِعَةِ الثَّقَافِيَّةِ يَا مُحَمَّدُ.»
+            <br/><button class="show-answer-btn" onclick="toggleAnswer(this)">اعرض الإجابة</button>
+<div class="quiz-answer">✅ <strong>شَارِكْ</strong> — أَمْرٌ لِلْمُفْرَدِ الْمُذَكَّرِ.</div>
+</div>
+</li>
+<!-- تدريب 13 الثاني -->
+<li>
+<div style="width:100%">
+<strong>تَدْرِيبٌ (١٣) — (شَارِكْ — اطلُبِي — ارْفَعُوا — قَدِّمْنَ)</strong><br/>
+            «أَرْجُوكُمْ يَا طُلَّابُ .............. أَيْدِيَكُمْ قَبْلَ الْإِجَابَةِ عَلَى السُّؤَالِ.»
+            <br/><button class="show-answer-btn" onclick="toggleAnswer(this)">اعرض الإجابة</button>
+<div class="quiz-answer">✅ <strong>ارْفَعُوا</strong> — أَمْرٌ لِجَمْعِ الْمُذَكَّرِ، بِحَذْفِ النُّونِ.</div>
+</div>
+</li>
+<!-- تدريب 14: ضع خطاً -->
+<li>
+<div style="width:100%"><div class="exercise-prompt">تَدْرِيبٌ (١٤) مِنَ الْكِتَابِ — «يَا لَمَى وَيَا أَمْجَادُ .............. مِنَ الْمُمَرِّضَةِ إِحْضَارَ الدَّوَاءِ.»</div><button class="show-answer-btn" onclick="toggleAnswer(this)">اعرض الإجابة</button><div class="quiz-answer">✅ <strong>اطلُبَا</strong> — الْمُخَاطَبُ مُثَنَّى (لَمَى وَأَمْجَادُ)، بِحَذْفِ النُّونِ.</div></div>
+</li>
+<!-- تدريب 14 الثاني -->
+<li>
+<div style="width:100%"><div class="exercise-prompt">تَدْرِيبٌ (١٤) — «أَيُّهَا الْمُسَافِرُونَ .............. إِلَى الطَّائِرَةِ.»</div><button class="show-answer-btn" onclick="toggleAnswer(this)">اعرض الإجابة</button><div class="quiz-answer">✅ <strong>اصْعَدُوا</strong> — أَمْرٌ لِجَمْعِ الْمُذَكَّرِ، بِحَذْفِ النُّونِ.</div></div>
+</li>
+<!-- تدريب 15: مطابقة -->
+<li>
+<div style="width:100%">
+<strong>تَدْرِيبٌ (١٥) مِنَ الْكِتَابِ — صِلْ بَيْنَ فِعْلِ الْأَمْرِ فِي الْقَائِمَةِ (أ) وَمَا يُنَاسِبُهُ فِي الْقَائِمَةِ (ب):</strong>
+<div class="match-grid">
+<div class="match-col">
+<div class="match-label">الْقَائِمَةُ (أ)</div>
+<div class="match-item a-side">احْمِلِ</div>
+<div class="match-item a-side">ارْكُضْ</div>
+<div class="match-item a-side">رَاجِعْ</div>
+<div class="match-item a-side">حُلَّ</div>
+</div>
+<div class="match-col">
+<div class="match-label">الْقَائِمَةُ (ب)</div>
+<div class="match-item b-side">دُرُوسَكَ</div>
+<div class="match-item b-side">الْأَسْئِلَةَ</div>
+<div class="match-item b-side">الْحَقَائِبَ</div>
+<div class="match-item b-side">مُسْرِعًا</div>
+</div>
+</div>
+<button class="show-answer-btn" onclick="toggleAnswer(this)">اعرض الإجابة</button>
+<div class="quiz-answer">
+              ✅ احْمِلِ ← <strong>الْحَقَائِبَ</strong><br/>
+              ✅ ارْكُضْ ← <strong>مُسْرِعًا</strong><br/>
+              ✅ رَاجِعْ ← <strong>دُرُوسَكَ</strong><br/>
+              ✅ حُلَّ ← <strong>الْأَسْئِلَةَ</strong>
+</div>
+</div>
+</li>
+<!-- Q: convert to نهي -->
+<li>
+<div style="width:100%"><strong>حَوِّلْ إِلَى النَّهْيِ:</strong> «اِجْلِسْ هُنَا.»
+          <br/><button class="show-answer-btn" onclick="toggleAnswer(this)">اعرض الإجابة</button>
+<div class="quiz-answer">✅ <strong>لَا تَجْلِسْ هُنَا.</strong> — (لَا النَّاهِيَةُ + مُضَارِعٌ مَجْزُومٌ بِالسُّكُونِ)</div>
+</div>
+</li>
+<!-- Q: TF -->
+<li>
+<div style="width:100%"><div class="exercise-prompt">صَحِّحِ الْعِبَارَةَ عِنْدَ الْخَطَأِ: «لَا تَكْتُبَا» أَمْرٌ لِلْمُثَنَّى.</div><button class="show-answer-btn" onclick="toggleAnswer(this)">اعرض الإجابة</button><div class="quiz-answer">❌ خَطَأٌ — «لَا تَكْتُبَا» <strong>نَهْيٌ</strong> لِلْمُثَنَّى. أَمَّا الْأَمْرُ لِلْمُثَنَّى فَهُوَ <strong>اُكْتُبَا</strong>.</div></div>
+</li>
+</ul>
+</div>
+</div>
+</article>
+<!-- ══════════════════════════════════════════ -->
+<!-- LESSON 13 -->
+<!-- ══════════════════════════════════════════ -->
+<article class="lesson-card" id="l13">
+<div class="lesson-header">
+<div class="lesson-num-badge">١٣</div>
+<div class="lesson-title-wrap">
+<div class="lesson-num-text">الدَّرْسُ الثَّالِثُ عَشَرَ</div>
+<h2 class="lesson-title">تَصْرِيفُ فِعْلَيِ الْمُضَارِعِ وَالْأَمْرِ</h2>
+</div>
+</div>
+<div class="lesson-body">
+<div class="section-block">
+<h3 class="section-title"><span>📖</span> إِضَاءَةٌ</h3>
+<div class="def-box">
+        فِعْلُ الْأَمْرِ يُؤْخَذُ مِنَ الْفِعْلِ الْمُضَارِعِ بِحَذْفِ حَرْفِ الْمُضَارَعَةِ وَجَزْمِ آخِرِهِ، وَيُخَاطَبُ بِهِ خَمْسَةُ أَنْوَاعٍ:
+        <br/>
+        أَنْتَ ← <strong>اكْتُبْ</strong>  | 
+        أَنْتِ ← <strong>اكْتُبِي</strong>  | 
+        أَنْتُمَا ← <strong>اكْتُبَا</strong>  | 
+        أَنْتُمْ ← <strong>اكْتُبُوا</strong>  | 
+        أَنْتُنَّ ← <strong>اكْتُبْنَ</strong>
+</div>
+</div>
+<div class="section-block">
+<h3 class="section-title"><span>📊</span> تَصْرِيفُ فِعْلِ (كَتَبَ) — الْمُضَارِعُ وَالْأَمْرُ</h3>
+<div class="decl-container">
+<table class="arabic-table">
+<thead>
+<tr><th>الضَّمِيرُ</th><th>الْمُضَارِعُ</th><th>الْأَمْرُ</th></tr>
+</thead>
+<tbody>
+<tr><td>أَنَا</td><td>أَكْتُبُ</td><td>—</td></tr>
+<tr><td>نَحْنُ</td><td>نَكْتُبُ</td><td>—</td></tr>
+<tr><td>أَنْتَ</td><td>تَكْتُبُ</td><td class="highlight-cell">اُكْتُبْ</td></tr>
+<tr><td>أَنْتِ</td><td>تَكْتُبِينَ</td><td class="highlight-cell">اُكْتُبِي</td></tr>
+<tr><td>أَنْتُمَا</td><td>تَكْتُبَانِ</td><td class="highlight-cell">اُكْتُبَا</td></tr>
+<tr><td>أَنْتُمْ</td><td>تَكْتُبُونَ</td><td class="highlight-cell">اُكْتُبُوا</td></tr>
+<tr><td>أَنْتُنَّ</td><td>تَكْتُبْنَ</td><td class="highlight-cell">اُكْتُبْنَ</td></tr>
+<tr><td>هُوَ</td><td>يَكْتُبُ</td><td>—</td></tr>
+<tr><td>هِيَ</td><td>تَكْتُبُ</td><td>—</td></tr>
+<tr><td>هُمَا (مُذَكَّرٌ)</td><td>يَكْتُبَانِ</td><td>—</td></tr>
+<tr><td>هُمَا (مُؤَنَّثٌ)</td><td>تَكْتُبَانِ</td><td>—</td></tr>
+<tr><td>هُمْ</td><td>يَكْتُبُونَ</td><td>—</td></tr>
+<tr><td>هُنَّ</td><td>يَكْتُبْنَ</td><td>—</td></tr>
+</tbody>
+</table>
+</div>
+</div>
+<div class="section-block">
+<h3 class="section-title"><span>🔗</span> تَدْرِيبٌ (١٥) — صِلْ بَيْنَ الْعَمُودَيْنِ</h3>
+<div class="two-col">
+<div class="rule-card">
+<div class="rule-head">الْقَائِمَةُ (أ) — فِعْلُ الْأَمْرِ</div>
+          اِحْمِلْ<br/>
+          اِرْكُضْ<br/>
+          رَاجِعْ<br/>
+          حُلَّ
+        </div>
+<div class="rule-card">
+<div class="rule-head">الْقَائِمَةُ (ب) — الْمُكَمِّلُ</div>
+          دُرُوسَكَ<br/>
+          الْأَسْئِلَةَ<br/>
+          الْحَقَائِبَ<br/>
+          مُسْرِعًا
+        </div>
+</div>
+<div class="note-box" style="margin-top:12px">
+<span class="note-label">✅ الرَّبْطُ الصَّحِيحُ:</span>
+        اِحْمِلِ الْحَقَائِبَ — اِرْكُضْ مُسْرِعًا — رَاجِعْ دُرُوسَكَ — حُلَّ الْأَسْئِلَةَ
+      </div>
+</div>
+<div class="quiz-section">
+<div class="quiz-title">تَدْرِيبَاتٌ وَتَمَارِينُ</div>
+<ul class="quiz-list">
+<li>
+<div>صَرِّفْ فِعْلَ «ذَهَبَ» فِي الْمُضَارِعِ مَعَ ضَمَائِرِ: هُوَ / هِيَ / هُمْ / هُنَّ
+          <br/><button class="show-answer-btn" onclick="toggleAnswer(this)">اعرض الإجابة</button>
+<div class="quiz-answer">✅ يَذْهَبُ / تَذْهَبُ / يَذْهَبُونَ / يَذْهَبْنَ</div></div>
+</li>
+<li>
+<div>اِسْتَخْرِجْ فِعْلَ الْأَمْرِ مِنَ الْفِعْلِ الْمُضَارِعِ: تَجْلِسُ (أَنْتَ) — تَجْلِسِينَ (أَنْتِ) — تَجْلِسُونَ (أَنْتُمْ)
+          <br/><button class="show-answer-btn" onclick="toggleAnswer(this)">اعرض الإجابة</button>
+<div class="quiz-answer">✅ اِجْلِسْ — اِجْلِسِي — اِجْلِسُوا</div></div>
+</li>
+<li>
+<div>عَبِّرْ عَنِ الصُّوَرِ التَّالِيَةِ بِفِعْلِ الْأَمْرِ الْمُنَاسِبِ: رَتَّبِي — سَاعِدُوا — نَمْ — اِحْفَظَا
+          <br/><button class="show-answer-btn" onclick="toggleAnswer(this)">اعرض الإجابة</button>
+<div class="quiz-answer">✅ رَتِّبِي غُرْفَتَكِ. / سَاعِدُوا الْفُقَرَاءَ. / نَمْ مُبَكِّرًا. / اِحْفَظَا الدَّرْسَ.</div></div>
+</li>
+<li>
+<div>حَوِّلْ إِلَى صِيغَةِ الْأَمْرِ لِلْمُؤَنَّثِ الْمُفْرَدِ: يَكْتُبُ — يَدْرُسُ — يَذْهَبُ
+          <br/><button class="show-answer-btn" onclick="toggleAnswer(this)">اعرض الإجابة</button>
+<div class="quiz-answer">✅ اُكْتُبِي — اُدْرُسِي — اِذْهَبِي</div></div>
+</li>
+</ul>
+</div>
+</div>
+</article>
+<!-- ══════════════════════════════════════════ -->
+<!-- LESSON 14 -->
+<!-- ══════════════════════════════════════════ -->
+<article class="lesson-card" id="l14">
+<div class="lesson-header">
+<div class="lesson-num-badge">١٤</div>
+<div class="lesson-title-wrap">
+<div class="lesson-num-text">الدَّرْسُ الرَّابِعُ عَشَرَ</div>
+<h2 class="lesson-title">حَرْفَا الِاسْتِقْبَالِ (السِّينُ وَسَوْفَ)</h2>
+</div>
+</div>
+<div class="lesson-body">
+<div class="section-block">
+<h3 class="section-title"><span>📖</span> إِضَاءَةٌ</h3>
+<div class="def-box">
+        يَدْخُلُ حَرْفَا الِاسْتِقْبَالِ عَلَى الْفِعْلِ الْمُضَارِعِ وَيُفِيدَانِ فِعْلَ شَيْءٍ مَا فِي الْمُسْتَقْبَلِ.
+        <br/>• <strong>السِّينُ (سَـ)</strong>: تُفِيدُ قُرْبَ زَمَنِ الْحَدَثِ فِي الْمُسْتَقْبَلِ.
+        <br/>• <strong>سَوْفَ</strong>: زَمَنُهَا أَكْثَرُ مِنْ زَمَنِ السِّينِ — فِيهَا بُعْدُ زَمَنِ الْحَدَثِ فِي الْمُسْتَقْبَلِ.
+        <br/>قَالَ تَعَالَى: ﴿وَلَسَوْفَ يُعْطِيكَ رَبُّكَ فَتَرْضَى﴾
+      </div>
+</div>
+<div class="section-block">
+<h3 class="section-title"><span>📊</span> الْمُقَارَنَةُ</h3>
+<div class="two-col">
+<div class="rule-card">
+<div class="rule-head">السِّينُ — قُرْبُ الزَّمَنِ</div>
+          سَيَذْهَبُ أَحْمَدُ غَدًا.<br/>
+          سَنُسَافِرُ الْأُسْبُوعَ الْقَادِمَ.<br/>
+          سَأَكْتُبُ الرِّسَالَةَ.
+        </div>
+<div class="rule-card">
+<div class="rule-head">سَوْفَ — بُعْدُ الزَّمَنِ / التَّأْكِيدُ</div>
+          سَوْفَ يَنْجَحُ بِإِذْنِ اللهِ.<br/>
+          سَوْفَ تَرَى نَتِيجَةَ عَمَلِكَ.<br/>
+          سَوْفَ يُحَاسَبُ كُلُّ إِنْسَانٍ.
+        </div>
+</div>
+</div>
+<div class="quiz-section">
+<div class="quiz-title">تَدْرِيبَاتٌ وَتَمَارِينُ</div>
+<ul class="quiz-list">
+<li>
+<div>حَوِّلْ إِلَى الْمُسْتَقْبَلِ بِاسْتِخْدَامِ «سَـ»: «يَدْرُسُ الطَّالِبُ.»
+          <br/><button class="show-answer-btn" onclick="toggleAnswer(this)">اعرض الإجابة</button>
+<div class="quiz-answer">✅ <strong>سَيَدْرُسُ</strong> الطَّالِبُ.</div></div>
+</li>
+<li>
+<div>حَوِّلْ إِلَى الْمُسْتَقْبَلِ بِاسْتِخْدَامِ «سَوْفَ»: «يَذْهَبُ إِلَى الْمَدْرَسَةِ.»
+          <br/><button class="show-answer-btn" onclick="toggleAnswer(this)">اعرض الإجابة</button>
+<div class="quiz-answer">✅ <strong>سَوْفَ يَذْهَبُ</strong> إِلَى الْمَدْرَسَةِ.</div></div>
+</li>
+<li>
+<div>مَا الْفَرْقُ بَيْنَ: «سَأُسَافِرُ غَدًا.» وَ «سَوْفَ أُسَافِرُ.»؟ اشْرَحْ.
+          <br/><button class="show-answer-btn" onclick="toggleAnswer(this)">اعرض الإجابة</button>
+<div class="quiz-answer">✅ «سَأُسَافِرُ غَدًا» تُفِيدُ قُرْبَ السَّفَرِ (غَدًا). «سَوْفَ أُسَافِرُ» تُفِيدُ بُعْدَ الزَّمَنِ أَوِ التَّأْكِيدَ دُونَ تَحْدِيدِ وَقْتٍ قَرِيبٍ.</div></div>
+</li>
+<li>
+<div>أَضِفْ حَرْفَ الِاسْتِقْبَالِ الْمُنَاسِبَ: «......... يَعُودُ الْمُسَافِرُ بَعْدَ سَنَوَاتٍ.»
+          <br/><button class="show-answer-btn" onclick="toggleAnswer(this)">اعرض الإجابة</button>
+<div class="quiz-answer">✅ <strong>سَوْفَ</strong> يَعُودُ الْمُسَافِرُ بَعْدَ سَنَوَاتٍ. (لِأَنَّ الزَّمَنَ بَعِيدٌ)</div></div>
+</li>
+</ul>
+</div>
+</div>
+</article>
+<!-- ══════════════════════════════════════════ -->
+<!-- LESSON 15 -->
+<!-- ══════════════════════════════════════════ -->
+<article class="lesson-card" id="l15">
+<div class="lesson-header">
+<div class="lesson-num-badge">١٥</div>
+<div class="lesson-title-wrap">
+<div class="lesson-num-text">الدَّرْسُ الْخَامِسُ عَشَرَ</div>
+<h2 class="lesson-title">أَدَوَاتُ النَّفْيِ (لَا — لَمْ — لَنْ — لَيْسَ)</h2>
+</div>
+</div>
+<div class="lesson-body">
+<div class="section-block">
+<h3 class="section-title"><span>📖</span> إِضَاءَةٌ</h3>
+<div class="def-box">
+        • <strong>لَمْ:</strong> تَنْفِي حُدُوثَ الْفِعْلِ الْمُضَارِعِ، وَتَقْلِبُ مَعْنَاهُ إِلَى الْمَاضِي، وَتَجْزِمُ الْمُضَارِعَ.
+        <br/>• <strong>لَنْ:</strong> تَنْفِي وُقُوعَ الْفِعْلِ فِي الْمُسْتَقْبَلِ، وَتَنْصِبُ الْمُضَارِعَ.
+        <br/>• <strong>لَا:</strong> تَدْخُلُ عَلَى الْأَسْمَاءِ وَالْأَفْعَالِ، وَتُفِيدُ النَّفْيَ، وَالْمُضَارِعُ مَعَهَا مَرْفُوعٌ.
+        <br/>• <strong>لَيْسَ:</strong> تَدْخُلُ عَلَى الْجُمْلَةِ الِاسْمِيَّةِ، وَتُفِيدُ نَفْيَ حُدُوثِ الْخَبَرِ، تَرْفَعُ الِاسْمَ وَتَنْصِبُ الْخَبَرَ.
+      </div>
+</div>
+<div class="section-block">
+<h3 class="section-title"><span>📊</span> جَدْوَلُ أَدَوَاتِ النَّفْيِ</h3>
+<div class="decl-container">
+<table class="arabic-table">
+<thead>
+<tr><th>الْأَدَاةُ</th><th>تَدْخُلُ عَلَى</th><th>تَأْثِيرُهَا</th><th>مِثَالٌ</th></tr>
+</thead>
+<tbody>
+<tr><td class="highlight-cell">لَا</td><td>الْمُضَارِعِ / الْجُمْلَةِ الِاسْمِيَّةِ</td><td>الْمُضَارِعُ مَرْفُوعٌ</td><td>لَا يَذْهَبُ أَحْمَدُ.</td></tr>
+<tr><td class="highlight-cell">لَمْ</td><td>الْمُضَارِعِ (نَفْيُ الْمَاضِي)</td><td>تَجْزِمُ الْمُضَارِعَ</td><td>لَمْ يَذْهَبْ أَحْمَدُ.</td></tr>
+<tr><td class="highlight-cell">لَنْ</td><td>الْمُضَارِعِ (نَفْيُ الْمُسْتَقْبَلِ)</td><td>تَنْصِبُ الْمُضَارِعَ</td><td>لَنْ يَذْهَبَ أَحْمَدُ.</td></tr>
+<tr><td class="highlight-cell">لَيْسَ</td><td>الْجُمْلَةِ الِاسْمِيَّةِ</td><td>تَرْفَعُ الِاسْمَ وَتَنْصِبُ الْخَبَرَ</td><td>لَيْسَ أَحْمَدُ مَرِيضًا.</td></tr>
+<tr><td class="highlight-cell">مَا</td><td>الْجُمْلَةِ الِاسْمِيَّةِ / الْفِعْلِيَّةِ</td><td>لَا تَغْيِيرَ إِعْرَابِيَّ</td><td>مَا أَحْمَدُ مَرِيضٌ.</td></tr>
+</tbody>
+</table>
+</div>
+</div>
+<div class="quiz-section">
+<div class="quiz-title">تَدْرِيبَاتٌ وَتَمَارِينُ</div>
+<ul class="quiz-list">
+<li>
+<div>انْفِ الْجُمْلَةَ التَّالِيَةَ نَفْيَ الْمَاضِي: «ذَهَبَ أَحْمَدُ إِلَى السُّوقِ.»
+          <br/><button class="show-answer-btn" onclick="toggleAnswer(this)">اعرض الإجابة</button>
+<div class="quiz-answer">✅ <strong>لَمْ يَذْهَبْ</strong> أَحْمَدُ إِلَى السُّوقِ.</div></div>
+</li>
+<li>
+<div>انْفِ الْمُسْتَقْبَلَ: «سَيُسَافِرُ عَلِيٌّ إِلَى الرِّيَاضِ.»
+          <br/><button class="show-answer-btn" onclick="toggleAnswer(this)">اعرض الإجابة</button>
+<div class="quiz-answer">✅ <strong>لَنْ يُسَافِرَ</strong> عَلِيٌّ إِلَى الرِّيَاضِ.</div></div>
+</li>
+<li>
+<div>أَكْمِلْ: «.............. مُحَمَّدٌ طَالِبًا، بَلْ هُوَ مُعَلِّمٌ.»
+          <br/><button class="show-answer-btn" onclick="toggleAnswer(this)">اعرض الإجابة</button>
+<div class="quiz-answer">✅ <strong>لَيْسَ</strong> مُحَمَّدٌ طَالِبًا.</div></div>
+</li>
+<li>
+<div>انْفِ الْجُمْلَةَ التَّالِيَةَ نَفْيًا مُسْتَمِرًّا فِي الْحَاضِرِ: «يَأْكُلُ الطِّفْلُ الطَّعَامَ.»
+          <br/><button class="show-answer-btn" onclick="toggleAnswer(this)">اعرض الإجابة</button>
+<div class="quiz-answer">✅ <strong>لَا يَأْكُلُ</strong> الطِّفْلُ الطَّعَامَ.</div></div>
+</li>
+<li>
+<div>بَيِّنِ الْفَرْقَ بَيْنَ: «لَمْ يَكْتُبْ» وَ «لَنْ يَكْتُبَ» مِنْ حَيْثُ الزَّمَنُ وَعَلَامَةُ الْإِعْرَابِ.
+          <br/><button class="show-answer-btn" onclick="toggleAnswer(this)">اعرض الإجابة</button>
+<div class="quiz-answer">✅ «لَمْ يَكْتُبْ»: نَفْيُ الْمَاضِي، الْمُضَارِعُ مَجْزُومٌ بِالسُّكُونِ. / «لَنْ يَكْتُبَ»: نَفْيُ الْمُسْتَقْبَلِ، الْمُضَارِعُ مَنْصُوبٌ بِالْفَتْحَةِ.</div></div>
+</li>
+</ul>
+</div>
+</div>
+</article>
+<!-- ══════════════════════════════════════════ -->
+<!-- LESSON 16 -->
+<!-- ══════════════════════════════════════════ -->
+<article class="lesson-card" id="l16">
+<div class="lesson-header">
+<div class="lesson-num-badge">١٦</div>
+<div class="lesson-title-wrap">
+<div class="lesson-num-text">الدَّرْسُ السَّادِسُ عَشَرَ</div>
+<h2 class="lesson-title">الْبِنَاءُ وَالْإِعْرَابُ</h2>
+</div>
+</div>
+<div class="lesson-body">
+<div class="section-block">
+<h3 class="section-title"><span>📖</span> إِضَاءَةٌ — الِاسْمُ الْمُعْرَبُ</h3>
+<div class="def-box">
+<strong>الِاسْمُ الْمُعْرَبُ:</strong> هُوَ الِاسْمُ الَّذِي تَتَغَيَّرُ حَرَكَةُ آخِرِهِ بِحَسَبِ مَوْقِعِهِ مِنَ الْجُمْلَةِ.
+        <br/>وَقَدْ تَأْتِي عَلَامَتُهُ الْإِعْرَابِيَّةُ <strong>ظَاهِرَةً</strong> عَلَى آخِرِهِ، وَقَدْ تَأْتِي <strong>مُقَدَّرَةً</strong> عَلَى آخِرِهِ.
+        <br/>
+<br/>• الضَّمَّةُ عَلَامَةُ الرَّفْعِ: «طَالِبٌ مُجْتَهِدٌ» — «مُسْتَشْفًى جَدِيدٌ» (مُقَدَّرَةٌ)
+        <br/>• الْفَتْحَةُ عَلَامَةُ النَّصْبِ: «رَأَيْتُ الطَّالِبَ الْمُجْتَهِدَ» — «رَأَيْتُ الْمُسْتَشْفَى الْجَدِيدَ» (مُقَدَّرَةٌ)
+        <br/>• الْكَسْرَةُ عَلَامَةُ الْجَرِّ: «مَرَرْتُ بِالطَّالِبِ الْمُجْتَهِدِ» — «مَرَرْتُ بِالْمُسْتَشْفَى الْجَدِيدِ» (مُقَدَّرَةٌ)
+      </div>
+</div>
+<div class="section-block">
+<h3 class="section-title"><span>📖</span> إِضَاءَةٌ — الِاسْمُ الْمَبْنِيُّ</h3>
+<div class="def-box">
+<strong>الِاسْمُ الْمَبْنِيُّ:</strong> هُوَ الِاسْمُ الَّذِي تَلْزَمُهُ حَرَكَةٌ وَاحِدَةٌ عَلَى آخِرِهِ مَهْمَا تَغَيَّرَ مَوْقِعُهُ الْإِعْرَابِيُّ.
+        <br/>نُعْرِبُ الِاسْمَ الْمَبْنِيَّ فَنَقُولُ: مَبْنِيٌّ عَلَى الضَّمِّ مِثْلَ «حَيْثُ» — أَوِ الْفَتْحِ مِثْلَ «كَيْفَ» — أَوِ الْكَسْرِ مِثْلَ «هَؤُلَاءِ» — أَوِ السُّكُونِ مِثْلَ «هَذَا».
+      </div>
+</div>
+<div class="section-block">
+<h3 class="section-title"><span>📖</span> إِضَاءَةٌ — الْأَفْعَالُ الْمَبْنِيَّةُ وَالْمُعْرَبَةُ</h3>
+<div class="def-box">
+        • <strong>الْفِعْلَانِ الْمَبْنِيَّانِ:</strong> الْفِعْلُ الْمَاضِي وَفِعْلُ الْأَمْرِ — لَا تَتَغَيَّرُ حَرَكَةُ آخِرِهِمَا.
+        <br/>• <strong>الْفِعْلُ الْمُعْرَبُ:</strong> الْفِعْلُ الْمُضَارِعُ — تَتَغَيَّرُ حَرَكَتُهُ بِالرَّفْعِ وَالنَّصْبِ وَالْجَزْمِ.
+        <br/>وَيُبْنَى الْفِعْلُ الْمُضَارِعُ إِذَا اتَّصَلَتْ بِهِ <strong>نُونُ النِّسْوَةِ</strong> أَوْ <strong>نُونُ التَّوْكِيدِ</strong> فَقَطْ.
+      </div>
+</div>
+<div class="section-block">
+<h3 class="section-title"><span>📊</span> الْكَلِمَاتُ الْمَبْنِيَّةُ</h3>
+<div class="rule-grid">
+<div class="rule-card">
+<div class="rule-head">الضَّمَائِرُ — كُلُّهَا مَبْنِيَّةٌ</div>
+          أَنَا، هُوَ، هِيَ، أَنْتَ، نَحْنُ، هُمْ...
+        </div>
+<div class="rule-card">
+<div class="rule-head">أَسْمَاءُ الِاسْتِفْهَامِ</div>
+          مَنْ، مَا، مَتَى، أَيْنَ، كَيْفَ...
+        </div>
+<div class="rule-card">
+<div class="rule-head">أَسْمَاءُ الْإِشَارَةِ</div>
+          هَذَا، هَذِهِ، ذَلِكَ، تِلْكَ، هَؤُلَاءِ... (مَبْنِيٌّ عَلَى السُّكُونِ: «هَذَا»، وَقَدْ يَكُونُ فِي مَحَلِّ رَفْعٍ أَوْ نَصْبٍ أَوْ جَرٍّ)
+        </div>
+<div class="rule-card">
+<div class="rule-head">الْأَفْعَالُ الْمَاضِيَةُ وَفِعْلُ الْأَمْرِ</div>
+          كَتَبَ، ذَهَبَتْ، اُكْتُبْ، اِذْهَبِي...
+        </div>
+</div>
+</div>
+<div class="quiz-section">
+<div class="quiz-title">تَدْرِيبَاتٌ وَتَمَارِينُ</div>
+<ul class="quiz-list">
+<li>
+<div>حَدِّدْ: هَلْ «يَكْتُبُ» مَبْنِيٌّ أَمْ مُعْرَبٌ؟
+          <br/><button class="show-answer-btn" onclick="toggleAnswer(this)">اعرض الإجابة</button>
+<div class="quiz-answer">✅ <strong>مُعْرَبٌ</strong> — الْفِعْلُ الْمُضَارِعُ مُعْرَبٌ (مَرْفُوعٌ / مَنْصُوبٌ / مَجْزُومٌ)</div></div>
+</li>
+<li>
+<div>حَدِّدْ: هَلْ «هَذَا» مَبْنِيٌّ أَمْ مُعْرَبٌ؟
+          <br/><button class="show-answer-btn" onclick="toggleAnswer(this)">اعرض الإجابة</button>
+<div class="quiz-answer">✅ <strong>مَبْنِيٌّ</strong> عَلَى السُّكُونِ — لَا تَتَغَيَّرُ حَرَكَةُ آخِرِهِ</div></div>
+</li>
+<li>
+<div>حَدِّدِ الْمَبْنِيَّ وَالْمُعْرَبَ فِي الْجُمْلَةِ: «سَأَلَنِي زَيْدٌ.» (زَيْدٌ — نِي)
+          <br/><button class="show-answer-btn" onclick="toggleAnswer(this)">اعرض الإجابة</button>
+<div class="quiz-answer">✅ «زَيْدٌ»: مُعْرَبٌ (فَاعِلٌ مَرْفُوعٌ). «نِي» (يَاءُ الْمُتَكَلِّمِ): مَبْنِيٌّ فِي مَحَلِّ نَصْبٍ مَفْعُولٌ بِهِ.</div></div>
+</li>
+<li>
+<div>مَتَى يُبْنَى الْفِعْلُ الْمُضَارِعُ؟
+          <br/><button class="show-answer-btn" onclick="toggleAnswer(this)">اعرض الإجابة</button>
+<div class="quiz-answer">✅ يُبْنَى الْفِعْلُ الْمُضَارِعُ إِذَا اتَّصَلَتْ بِهِ <strong>نُونُ النِّسْوَةِ</strong> (يَكْتُبْنَ) أَوْ <strong>نُونُ التَّوْكِيدِ</strong> (لَيَكْتُبَنَّ) فَقَطْ.</div></div>
+</li>
+</ul>
+</div>
+</div>
+</article>
+<!-- ══════════════════════════════════════════ -->
+<!-- LESSON 17 -->
+<!-- ══════════════════════════════════════════ -->
+<article class="lesson-card" id="l17">
+<div class="lesson-header">
+<div class="lesson-num-badge">١٧</div>
+<div class="lesson-title-wrap">
+<div class="lesson-num-text">الدَّرْسُ السَّابِعُ عَشَرَ</div>
+<h2 class="lesson-title">عَلَامَاتُ الْإِعْرَابِ الْفَرْعِيَّةِ</h2>
+</div>
+</div>
+<div class="lesson-body">
+<div class="section-block">
+<h3 class="section-title"><span>📖</span> إِضَاءَةٌ</h3>
+<div class="def-box">
+        تُسْتَعْمَلُ الْعَلَامَاتُ الْفَرْعِيَّةُ (الْأَلِفُ وَالْوَاوُ وَالْيَاءُ وَغَيْرُهَا) عِوَضًا عَنِ الْعَلَامَاتِ الْأَصْلِيَّةِ (الضَّمَّةُ وَالْفَتْحَةُ وَالْكَسْرَةُ).
+        <br/>
+<br/>• <strong>لِلرَّفْعِ:</strong> الْأَلِفُ عَلَامَةُ رَفْعِ الْمُثَنَّى — الْوَاوُ عَلَامَةُ رَفْعِ الْأَسْمَاءِ الْخَمْسَةِ وَجَمْعِ الْمُذَكَّرِ السَّالِمِ.
+        <br/>• <strong>لِلنَّصْبِ:</strong> الْأَلِفُ عَلَامَةُ نَصْبِ الْأَسْمَاءِ الْخَمْسَةِ — الْيَاءُ عَلَامَةُ نَصْبِ الْمُثَنَّى وَجَمْعِ الْمُذَكَّرِ السَّالِمِ.
+        <br/>• <strong>لِلْجَرِّ:</strong> الْيَاءُ عَلَامَةُ جَرِّ الْأَسْمَاءِ الْخَمْسَةِ وَالْمُثَنَّى وَجَمْعِ الْمُذَكَّرِ السَّالِمِ.
+      </div>
+</div>
+<div class="section-block">
+<h3 class="section-title"><span>📊</span> جَدْوَلُ الْعَلَامَاتِ الْفَرْعِيَّةِ</h3>
+<div class="decl-container">
+<table class="arabic-table">
+<thead>
+<tr><th>نَوْعُ الِاسْمِ</th><th><span class="tag marfoo3">عَلَامَةُ الرَّفْعِ</span></th><th><span class="tag mansoob">عَلَامَةُ النَّصْبِ</span></th><th><span class="tag majroor">عَلَامَةُ الْجَرِّ</span></th><th>مِثَالٌ (رَفْعٌ)</th></tr>
+</thead>
+<tbody>
+<tr><td class="highlight-cell">الْمُثَنَّى</td><td>الْأَلِفُ (ـَانِ)</td><td>الْيَاءُ (ـَيْنِ)</td><td>الْيَاءُ (ـَيْنِ)</td><td>حَضَرَ طَالِبَانِ</td></tr>
+<tr><td class="highlight-cell">جَمْعُ الْمُذَكَّرِ السَّالِمِ</td><td>الْوَاوُ (ـُونَ)</td><td>الْيَاءُ (ـِينَ)</td><td>الْيَاءُ (ـِينَ)</td><td>حَضَرَ الْمُدَرِّسُونَ</td></tr>
+<tr><td class="highlight-cell">جَمْعُ الْمُؤَنَّثِ السَّالِمِ</td><td>الضَّمَّةُ</td><td>الْكَسْرَةُ ✱</td><td>الْكَسْرَةُ</td><td>حَضَرَتِ الطَّالِبَاتُ</td></tr>
+<tr><td class="highlight-cell">الْأَسْمَاءُ الْخَمْسَةُ</td><td>الْوَاوُ</td><td>الْأَلِفُ</td><td>الْيَاءُ</td><td>جَاءَ أَبُوكَ</td></tr>
+<tr><td class="highlight-cell">الْمَمْنُوعُ مِنَ الصَّرْفِ</td><td>الضَّمَّةُ</td><td>الْفَتْحَةُ</td><td>الْفَتْحَةُ ✱</td><td>زُرْتُ مَسَاجِدَ</td></tr>
+</tbody>
+</table>
+</div>
+<div class="note-box" style="margin-top:12px">
+<span class="note-label">✱ اسْتِثْنَاءَاتٌ مُهِمَّةٌ:</span>
+        جَمْعُ الْمُؤَنَّثِ السَّالِمِ: يُنْصَبُ بِالْكَسْرَةِ (بَدَلَ الْفَتْحَةِ) — الْمَمْنُوعُ مِنَ الصَّرْفِ: يُجَرُّ بِالْفَتْحَةِ (بَدَلَ الْكَسْرَةِ).
+      </div>
+</div>
+<div class="quiz-section">
+<div class="quiz-title">تَدْرِيبَاتٌ وَتَمَارِينُ</div>
+<ul class="quiz-list">
+<li>
+<div>حَدِّدْ عَلَامَةَ الْإِعْرَابِ الْفَرْعِيَّةَ فِي: «رَأَيْتُ مُعَلِّمِينَ.»
+          <br/><button class="show-answer-btn" onclick="toggleAnswer(this)">اعرض الإجابة</button>
+<div class="quiz-answer">✅ <strong>الْيَاءُ</strong> — عَلَامَةُ النَّصْبِ الْفَرْعِيَّةُ فِي جَمْعِ الْمُذَكَّرِ السَّالِمِ</div></div>
+</li>
+<li>
+<div>أَعْرِبْ: «سَافَرْتُ إِلَى مَسَاجِدَ كَثِيرَةٍ.» (مَسَاجِدَ: مَمْنُوعٌ مِنَ الصَّرْفِ)
+          <br/><button class="show-answer-btn" onclick="toggleAnswer(this)">اعرض الإجابة</button>
+<div class="quiz-answer">✅ مَسَاجِدَ: اسْمٌ مَجْرُورٌ وَعَلَامَةُ جَرِّهِ <strong>الْفَتْحَةُ</strong> (لِأَنَّهُ مَمْنُوعٌ مِنَ الصَّرْفِ)</div></div>
+</li>
+<li>
+<div>انْظُرْ فِي الْجُمَلِ وَحَدِّدِ الْعَلَامَةَ الْفَرْعِيَّةَ وَنَوْعَهَا: «رَأَيْتُ أَبَاكَ» — «شَرَحَ الدَّرْسَ أَخُوكَ» — «سَلَّمْتُ عَلَى الطَّالِبَيْنِ»
+          <br/><button class="show-answer-btn" onclick="toggleAnswer(this)">اعرض الإجابة</button>
+<div class="quiz-answer">✅ «أَبَاكَ»: مَنْصُوبٌ بِالْأَلِفِ (مِنَ الْأَسْمَاءِ الْخَمْسَةِ). / «أَخُوكَ»: مَرْفُوعٌ بِالْوَاوِ (مِنَ الْأَسْمَاءِ الْخَمْسَةِ). / «الطَّالِبَيْنِ»: مَجْرُورٌ بِالْيَاءِ (مُثَنَّى).</div></div>
+</li>
+</ul>
+</div>
+</div>
+</article>
+<!-- ══════════════════════════════════════════ -->
+<!-- LESSON 18 -->
+<!-- ══════════════════════════════════════════ -->
+<article class="lesson-card" id="l18">
+<div class="lesson-header">
+<div class="lesson-num-badge">١٨</div>
+<div class="lesson-title-wrap">
+<div class="lesson-num-text">الدَّرْسُ الثَّامِنُ عَشَرَ</div>
+<h2 class="lesson-title">كَانَ وَأَخَوَاتُهَا</h2>
+</div>
+</div>
+<div class="lesson-body">
+<div class="section-block">
+<h3 class="section-title"><span>📖</span> إِضَاءَةٌ</h3>
+<div class="def-box">
+        كَانَ وَأَخَوَاتُهَا: أَفْعَالٌ نَاسِخَةٌ نَاقِصَةٌ، تَدْخُلُ عَلَى الْجُمْلَةِ الِاسْمِيَّةِ لِتَرْفَعَ الْمُبْتَدَأَ وَتَنْصِبَ الْخَبَرَ.
+        <br/>الصِّيغَةُ: <strong>كَانَ + اسْمُ كَانَ (مَرْفُوعٌ) + خَبَرُ كَانَ (مَنْصُوبٌ)</strong>
+</div>
+</div>
+<div class="section-block">
+<h3 class="section-title"><span>📊</span> أَخَوَاتُ كَانَ وَدَلَالَاتُهَا</h3>
+<div class="decl-container">
+<table class="arabic-table">
+<thead>
+<tr><th>الْفِعْلُ</th><th>الدَّلَالَةُ</th><th>مِثَالٌ</th></tr>
+</thead>
+<tbody>
+<tr><td class="highlight-cell">كَانَ</td><td>وُقُوعُ حَدَثٍ فِي الزَّمَنِ الْمَاضِي</td><td>كَانَ الطَّالِبُ <strong>مُجْتَهِدًا</strong>.</td></tr>
+<tr><td class="highlight-cell">أَصْبَحَ</td><td>وُقُوعُ حَدَثٍ فِي زَمَنٍ مُحَدَّدٍ (الصَّبَاحُ)</td><td>أَصْبَحَ الْجَوُّ <strong>بَارِدًا</strong>.</td></tr>
+<tr><td class="highlight-cell">أَمْسَى</td><td>وُقُوعُ حَدَثٍ فِي الْمَسَاءِ</td><td>أَمْسَى الطِّفْلُ <strong>نَائِمًا</strong>.</td></tr>
+<tr><td class="highlight-cell">بَاتَ</td><td>وُقُوعُ حَدَثٍ فِي اللَّيْلِ</td><td>بَاتَ الْحَارِسُ <strong>يَقِظًا</strong>.</td></tr>
+<tr><td class="highlight-cell">صَارَ</td><td>التَّحَوُّلُ وَالِانْتِقَالُ</td><td>صَارَ الطَّالِبُ <strong>مُعَلِّمًا</strong>.</td></tr>
+<tr><td class="highlight-cell">ظَلَّ</td><td>الِاسْتِمْرَارُ</td><td>ظَلَّ الرَّجُلُ <strong>صَابِرًا</strong>.</td></tr>
+<tr><td class="highlight-cell">مَا زَالَ</td><td>الِاسْتِمْرَارُ</td><td>مَا زَالَ الْبَيْتُ <strong>جَمِيلًا</strong>.</td></tr>
+<tr><td class="highlight-cell">لَيْسَ</td><td>النَّفْيُ</td><td>لَيْسَ أَحْمَدُ <strong>مَرِيضًا</strong>.</td></tr>
+</tbody>
+</table>
+</div>
+</div>
+<div class="note-box" style="margin-top:16px">
+<span class="note-label">⚠️ مُلَاحَظَةُ الْإِعْرَابِ:</span>
+      اسْمُ كَانَ: <span class="tag marfoo3">مَرْفُوعٌ</span> — خَبَرُ كَانَ: <span class="tag mansoob">مَنْصُوبٌ</span>
+<br/>مِثَالٌ: كَانَ <u>الطَّالِبُ</u> (اسْمُ كَانَ — مَرْفُوعٌ) <u>مُجْتَهِدًا</u> (خَبَرُ كَانَ — مَنْصُوبٌ)
+    </div>
+<div class="quiz-section">
+<div class="quiz-title">تَدْرِيبَاتٌ وَتَمَارِينُ</div>
+<ul class="quiz-list">
+<li>
+<div>أَدْخِلْ «كَانَ» عَلَى الْجُمْلَةِ: «الطَّالِبُ مُجْتَهِدٌ.»
+          <br/><button class="show-answer-btn" onclick="toggleAnswer(this)">اعرض الإجابة</button>
+<div class="quiz-answer">✅ <strong>كَانَ الطَّالِبُ مُجْتَهِدًا.</strong> (مُجْتَهِدٌ → مُجْتَهِدًا)</div></div>
+</li>
+<li>
+<div>أَعْرِبْ: «صَارَ الطِّفْلُ شَابًّا.»
+          <br/><button class="show-answer-btn" onclick="toggleAnswer(this)">اعرض الإجابة</button>
+<div class="quiz-answer">✅ صَارَ: فِعْلٌ مَاضٍ نَاقِصٌ — الطِّفْلُ: اسْمُ صَارَ مَرْفُوعٌ — شَابًّا: خَبَرُ صَارَ مَنْصُوبٌ</div></div>
+</li>
+<li>
+<div>أَدْخِلِ الْفِعْلَ الْمُنَاسِبَ مِنْ أَخَوَاتِ كَانَ الدَّالَّ عَلَى الِاسْتِمْرَارِ: «.............. الْمَرِيضُ ضَعِيفًا رَغْمَ الْعِلَاجِ.»
+          <br/><button class="show-answer-btn" onclick="toggleAnswer(this)">اعرض الإجابة</button>
+<div class="quiz-answer">✅ <strong>مَا زَالَ</strong> الْمَرِيضُ ضَعِيفًا رَغْمَ الْعِلَاجِ. (أَوْ: ظَلَّ)</div></div>
+</li>
+<li>
+<div>مَيِّزْ: مَا الَّذِي يُفِيدُهُ كُلٌّ مِنْ: أَصْبَحَ / صَارَ / لَيْسَ؟
+          <br/><button class="show-answer-btn" onclick="toggleAnswer(this)">اعرض الإجابة</button>
+<div class="quiz-answer">✅ أَصْبَحَ: وُقُوعُ الْحَدَثِ فِي الصَّبَاحِ. / صَارَ: التَّحَوُّلُ وَالِانْتِقَالُ. / لَيْسَ: النَّفْيُ.</div></div>
+</li>
+</ul>
+</div>
+</div>
+</article>
+<!-- ══════════════════════════════════════════ -->
+<!-- LESSON 19 -->
+<!-- ══════════════════════════════════════════ -->
+<article class="lesson-card" id="l19">
+<div class="lesson-header">
+<div class="lesson-num-badge">١٩</div>
+<div class="lesson-title-wrap">
+<div class="lesson-num-text">الدَّرْسُ التَّاسِعُ عَشَرَ</div>
+<h2 class="lesson-title">إِنَّ وَأَخَوَاتُهَا</h2>
+</div>
+</div>
+<div class="lesson-body">
+<div class="section-block">
+<h3 class="section-title"><span>📖</span> إِضَاءَةٌ</h3>
+<div class="def-box">
+        إِنَّ وَأَخَوَاتُهَا: هِيَ حُرُوفٌ نَاسِخَةٌ تَدْخُلُ عَلَى الْجُمْلَةِ الِاسْمِيَّةِ (الْمُكَوَّنَةِ مِنْ مُبْتَدَأٍ وَخَبَرٍ)، فَتَنْصِبُ الْمُبْتَدَأَ وَيُسَمَّى <strong>اسْمَهَا</strong>، وَتَرْفَعُ الْخَبَرَ وَيُسَمَّى <strong>خَبَرَهَا</strong>.
+        <br/>وَهِيَ سِتَّةُ أَحْرُفٍ، لِكُلٍّ مِنْهَا مَعْنًى خَاصٌّ وَعَمَلُهَا وَاحِدٌ.
+        <br/>الصِّيغَةُ: <strong>إِنَّ + اسْمُ إِنَّ (مَنْصُوبٌ) + خَبَرُ إِنَّ (مَرْفُوعٌ)</strong>
+</div>
+</div>
+<div class="section-block">
+<h3 class="section-title"><span>📊</span> أَخَوَاتُ إِنَّ وَمَعَانِيهَا</h3>
+<div class="decl-container">
+<table class="arabic-table">
+<thead>
+<tr><th>الْحَرْفُ</th><th>الْمَعْنَى</th><th>مِثَالٌ</th></tr>
+</thead>
+<tbody>
+<tr><td class="highlight-cell">إِنَّ</td><td>تُفِيدُ تَوْكِيدَ الْمَعْنَى</td><td>إِنَّ اللهَ <strong>غَفُورٌ</strong>.</td></tr>
+<tr><td class="highlight-cell">أَنَّ</td><td>لِلتَّوْكِيدِ، وَتَأْتِي فِي وَسَطِ الْكَلَامِ غَالِبًا</td><td>عَلِمْتُ أَنَّ أَحْمَدَ <strong>نَاجِحٌ</strong>.</td></tr>
+<tr><td class="highlight-cell">كَأَنَّ</td><td>تُفِيدُ التَّشْبِيهَ — تَشْبِيهُ شَيْءٍ بِشَيْءٍ آخَرَ</td><td>كَأَنَّ الْقَمَرَ <strong>مِصْبَاحٌ</strong>.</td></tr>
+<tr><td class="highlight-cell">لَكِنَّ</td><td>تُفِيدُ الِاسْتِدْرَاكَ — مَنْعُ فَهْمٍ خَاطِئٍ سَابِقٍ</td><td>هُوَ فَقِيرٌ لَكِنَّهُ <strong>كَرِيمٌ</strong>.</td></tr>
+<tr><td class="highlight-cell">لَيْتَ</td><td>تُفِيدُ التَّمَنِّيَ — طَلَبُ الْمُسْتَحِيلِ أَوِ الصَّعْبِ</td><td>لَيْتَ الشَّبَابَ <strong>يَعُودُ</strong>.</td></tr>
+<tr><td class="highlight-cell">لَعَلَّ</td><td>تُفِيدُ الرَّجَاءَ وَالتَّوَقُّعَ — طَلَبُ الْمُمْكِنِ</td><td>لَعَلَّ الْجَوَّ <strong>جَمِيلٌ</strong>.</td></tr>
+</tbody>
+</table>
+</div>
+</div>
+<div class="note-box important" style="margin-top:14px">
+<span class="note-label red">🔁 الْفَرْقُ الْجَوْهَرِيُّ: كَانَ مُقَابِلَ إِنَّ</span>
+      كَانَ: تَرْفَعُ الِاسْمَ وَتَنْصِبُ الْخَبَرَ ← الِاسْمُ مَرْفُوعٌ / الْخَبَرُ مَنْصُوبٌ<br/>
+      إِنَّ: تَنْصِبُ الِاسْمَ وَتَرْفَعُ الْخَبَرَ ← الِاسْمُ مَنْصُوبٌ / الْخَبَرُ مَرْفُوعٌ
+    </div>
+<div class="quiz-section">
+<div class="quiz-title">تَدْرِيبَاتٌ وَتَمَارِينُ</div>
+<ul class="quiz-list">
+<li>
+<div>أَدْخِلْ «إِنَّ» عَلَى الْجُمْلَةِ: «الْمُسْلِمُ أَخُو الْمُسْلِمِ.»
+          <br/><button class="show-answer-btn" onclick="toggleAnswer(this)">اعرض الإجابة</button>
+<div class="quiz-answer">✅ <strong>إِنَّ الْمُسْلِمَ أَخُو الْمُسْلِمِ.</strong> (الْمُسْلِمُ → الْمُسْلِمَ)</div></div>
+</li>
+<li>
+<div>حَدِّدِ اسْمَ إِنَّ وَخَبَرَهَا: «إِنَّ الصَّلَاةَ تَنْهَى عَنِ الْفَحْشَاءِ.»
+          <br/><button class="show-answer-btn" onclick="toggleAnswer(this)">اعرض الإجابة</button>
+<div class="quiz-answer">✅ اسْمُ إِنَّ: <strong>الصَّلَاةَ</strong> (مَنْصُوبٌ) — الْخَبَرُ: <strong>جُمْلَةُ تَنْهَى عَنِ الْفَحْشَاءِ</strong> (مَرْفُوعٌ مَحَلًّا)</div></div>
+</li>
+<li>
+<div>أَيُّ حَرْفٍ مِنْ أَخَوَاتِ إِنَّ يُفِيدُ التَّشْبِيهَ؟ مَثِّلْ.
+          <br/><button class="show-answer-btn" onclick="toggleAnswer(this)">اعرض الإجابة</button>
+<div class="quiz-answer">✅ <strong>كَأَنَّ</strong> — مِثَالٌ: كَأَنَّ الشَّمْسَ مِصْبَاحٌ كَبِيرٌ.</div></div>
+</li>
+<li>
+<div>أَكْمِلِ الْجُمْلَةَ بِالْحَرْفِ الْمُنَاسِبِ مِنْ أَخَوَاتِ إِنَّ: «.......... الطَّالِبَ كَسُولٌ، .......... هُوَ ذَكِيٌّ.» (أَحَدُهُمَا لِلتَّوْكِيدِ وَالْآخَرُ لِلِاسْتِدْرَاكِ)
+          <br/><button class="show-answer-btn" onclick="toggleAnswer(this)">اعرض الإجابة</button>
+<div class="quiz-answer">✅ <strong>إِنَّ</strong> الطَّالِبَ كَسُولٌ، <strong>لَكِنَّهُ</strong> ذَكِيٌّ.</div></div>
+</li>
+</ul>
+</div>
+</div>
+</article>
+<!-- ══════════════════════════════════════════ -->
+<!-- LESSON 20 -->
+<!-- ══════════════════════════════════════════ -->
+<article class="lesson-card" id="l20">
+<div class="lesson-header">
+<div class="lesson-num-badge">٢٠</div>
+<div class="lesson-title-wrap">
+<div class="lesson-num-text">الدَّرْسُ الْعِشْرُونَ</div>
+<h2 class="lesson-title">الْأَسْمَاءُ الْخَمْسَةُ</h2>
+</div>
+</div>
+<div class="lesson-body">
+<div class="section-block">
+<h3 class="section-title"><span>📖</span> إِضَاءَةٌ</h3>
+<div class="def-box">
+        الْأَسْمَاءُ الْخَمْسَةُ هِيَ: <strong>أَبٌ — أَخٌ — حَمٌ — فُوٌ — ذُو</strong>، وَلَهَا عَلَامَاتُ إِعْرَابٍ خَاصَّةٌ:
+        تُرْفَعُ بِالْوَاوِ، وَتُنْصَبُ بِالْأَلِفِ، وَتُجَرُّ بِالْيَاءِ.
+      </div>
+</div>
+<div class="section-block">
+<h3 class="section-title"><span>📊</span> إِعْرَابُ الْأَسْمَاءِ الْخَمْسَةِ</h3>
+<div class="decl-container">
+<table class="arabic-table">
+<thead>
+<tr><th>الِاسْمُ</th><th>الْمَعْنَى</th><th><span class="tag marfoo3">الرَّفْعُ (وَاوٌ)</span></th><th><span class="tag mansoob">النَّصْبُ (أَلِفٌ)</span></th><th><span class="tag majroor">الْجَرُّ (يَاءٌ)</span></th></tr>
+</thead>
+<tbody>
+<tr><td class="highlight-cell">أَبٌ</td><td>الْوَالِدُ</td><td>جَاءَ أَبُوكَ</td><td>رَأَيْتُ أَبَاكَ</td><td>سَلَّمْتُ عَلَى أَبِيكَ</td></tr>
+<tr><td class="highlight-cell">أَخٌ</td><td>الشَّقِيقُ</td><td>هَذَا أَخُوكَ</td><td>قَابَلْتُ أَخَاكَ</td><td>تَحَدَّثْتُ مَعَ أَخِيكَ</td></tr>
+<tr><td class="highlight-cell">حَمٌ</td><td>قَرِيبُ الزَّوْجِ / الزَّوْجَةِ</td><td>حَمُوكَ رَجُلٌ طَيِّبٌ</td><td>اِحْتَرَمْتُ حَمَاكَ</td><td>اسْتَمَعْتُ إِلَى حَمِيكَ</td></tr>
+<tr><td class="highlight-cell">فُوٌ</td><td>الْفَمُ</td><td>فُوكَ يَنْطِقُ بِالْحَقِّ</td><td>نَظِّفْ فَاكَ</td><td>اِبْتَسِمْ بِفِيكَ</td></tr>
+<tr><td class="highlight-cell">ذُو</td><td>صَاحِبُ (بِمَعْنَى صَاحِبِ)</td><td>هُوَ ذُو عِلْمٍ</td><td>رَأَيْتُ ذَا مَالٍ</td><td>مَرَرْتُ بِذِي خُلُقٍ</td></tr>
+</tbody>
+</table>
+</div>
+</div>
+<div class="note-box" style="margin-top:14px">
+<span class="note-label">⚠️ شُرُوطُ عَمَلِ الْأَسْمَاءِ الْخَمْسَةِ:</span>
+      ١. أَنْ تَكُونَ مُضَافَةً إِلَى ضَمِيرٍ أَوِ اسْمٍ.
+      <br/>٢. أَنْ تَكُونَ مُفْرَدَةً (لَيْسَتْ مُثَنَّىً وَلَا جَمْعًا).
+    </div>
+<div class="quiz-section">
+<div class="quiz-title">تَدْرِيبَاتٌ وَتَمَارِينُ</div>
+<ul class="quiz-list">
+<li>
+<div>أَعْرِبْ: «جَاءَ أَبُوكَ.»
+          <br/><button class="show-answer-btn" onclick="toggleAnswer(this)">اعرض الإجابة</button>
+<div class="quiz-answer">✅ أَبُوكَ: فَاعِلٌ مَرْفُوعٌ وَعَلَامَةُ رَفْعِهِ <strong>الْوَاوُ</strong> (لِأَنَّهُ مِنَ الْأَسْمَاءِ الْخَمْسَةِ)</div></div>
+</li>
+<li>
+<div>ضَعْ فِي الْجُمْلَةِ بِحَالَةِ الْجَرِّ: «تَحَدَّثْتُ مَعَ .............. (أَخٌ + كَ)»
+          <br/><button class="show-answer-btn" onclick="toggleAnswer(this)">اعرض الإجابة</button>
+<div class="quiz-answer">✅ تَحَدَّثْتُ مَعَ <strong>أَخِيكَ</strong> — مَجْرُورٌ بِالْيَاءِ</div></div>
+</li>
+<li>
+<div>صُغْ جُمْلَةً تَسْتَخْدِمُ فِيهَا «ذُو» فِي حَالَةِ الرَّفْعِ.
+          <br/><button class="show-answer-btn" onclick="toggleAnswer(this)">اعرض الإجابة</button>
+<div class="quiz-answer">✅ «الْمُعَلِّمُ الْجَيِّدُ ذُو عِلْمٍ وَصَبْرٍ.» — ذُو: خَبَرٌ مَرْفُوعٌ بِالْوَاوِ.</div></div>
+</li>
+<li>
+<div>لِمَاذَا لَا تَعْمَلُ الْأَسْمَاءُ الْخَمْسَةُ فِي «أَبَانِ» (الْمُثَنَّى)؟
+          <br/><button class="show-answer-btn" onclick="toggleAnswer(this)">اعرض الإجابة</button>
+<div class="quiz-answer">✅ لِأَنَّ مِنْ شُرُوطِ عَمَلِهَا أَنْ تَكُونَ مُفْرَدَةً — الْمُثَنَّى لَهُ عَلَامَاتُ إِعْرَابٍ خَاصَّةٌ بِهِ (الْأَلِفُ وَالْيَاءُ).</div></div>
+</li>
+</ul>
+</div>
+</div>
+</article>
+<!-- ══════════════════════════════════════════ -->
+<!-- LESSON 21 -->
+<!-- ══════════════════════════════════════════ -->
+<article class="lesson-card" id="l21">
+<div class="lesson-header">
+<div class="lesson-num-badge">٢١</div>
+<div class="lesson-title-wrap">
+<div class="lesson-num-text">الدَّرْسُ الْحَادِي وَالْعِشْرُونَ</div>
+<h2 class="lesson-title">الْأَفْعَالُ الْخَمْسَةُ</h2>
+</div>
+</div>
+<div class="lesson-body">
+<div class="section-block">
+<h3 class="section-title"><span>📖</span> إِضَاءَةٌ</h3>
+<div class="def-box">
+        الْأَفْعَالُ الْخَمْسَةُ: هِيَ أَفْعَالٌ مُضَارِعَةٌ تَتَّصِلُ بِأَلِفِ الِاثْنَيْنِ أَوْ وَاوِ الْجَمَاعَةِ أَوْ يَاءِ الْمُخَاطَبَةِ، وَتَدُلُّ غَالِبًا عَلَى الْعَمَلِ الْجَمَاعِيِّ وَالْمُشَارَكَةِ.
+        <br/>• عَلَامَةُ رَفْعِهَا: <strong>ثُبُوتُ النُّونِ</strong>
+<br/>• عَلَامَةُ نَصْبِهَا وَجَزْمِهَا: <strong>حَذْفُ النُّونِ</strong>
+<br/>وَتَأْتِي عَلَى خَمْسِ صِيَغٍ: يَفْعَلَانِ / تَفْعَلَانِ / يَفْعَلُونَ / تَفْعَلُونَ / تَفْعَلِينَ
+      </div>
+</div>
+<div class="section-block">
+<h3 class="section-title"><span>📊</span> الْأَفْعَالُ الْخَمْسَةُ وَإِعْرَابُهَا</h3>
+<div class="decl-container">
+<table class="arabic-table">
+<thead>
+<tr><th>الْفِعْلُ</th><th>الضَّمِيرُ</th><th><span class="tag marfoo3">الرَّفْعُ</span></th><th><span class="tag mansoob">النَّصْبُ (لَنْ)</span></th><th><span class="tag majzoom">الْجَزْمُ (لَمْ)</span></th></tr>
+</thead>
+<tbody>
+<tr><td>يَفْعَلَانِ</td><td>هُمَا (مُذَكَّرٌ)</td><td>يَكْتُبَا<strong>نِ</strong></td><td>لَنْ يَكْتُبَا</td><td>لَمْ يَكْتُبَا</td></tr>
+<tr><td>تَفْعَلَانِ</td><td>هُمَا (مُؤَنَّثٌ)</td><td>تَكْتُبَا<strong>نِ</strong></td><td>لَنْ تَكْتُبَا</td><td>لَمْ تَكْتُبَا</td></tr>
+<tr><td>تَفْعَلَانِ</td><td>أَنْتُمَا</td><td>تَكْتُبَا<strong>نِ</strong></td><td>لَنْ تَكْتُبَا</td><td>لَمْ تَكْتُبَا</td></tr>
+<tr><td>يَفْعَلُونَ</td><td>هُمْ</td><td>يَكْتُبُو<strong>نَ</strong></td><td>لَنْ يَكْتُبُوا</td><td>لَمْ يَكْتُبُوا</td></tr>
+<tr><td>تَفْعَلِينَ</td><td>أَنْتِ</td><td>تَكْتُبِي<strong>نَ</strong></td><td>لَنْ تَكْتُبِي</td><td>لَمْ تَكْتُبِي</td></tr>
+</tbody>
+</table>
+</div>
+</div>
+<div class="quiz-section">
+<div class="quiz-title">تَدْرِيبَاتٌ وَتَمَارِينُ</div>
+<ul class="quiz-list">
+<li>
+<div>انْفِ بِـ «لَمْ»: «يَذْهَبُونَ إِلَى الْمَسْجِدِ.»
+          <br/><button class="show-answer-btn" onclick="toggleAnswer(this)">اعرض الإجابة</button>
+<div class="quiz-answer">✅ <strong>لَمْ يَذْهَبُوا</strong> إِلَى الْمَسْجِدِ. (حُذِفَتِ النُّونُ)</div></div>
+</li>
+<li>
+<div>انْفِ بِـ «لَنْ»: «تَدْرُسِينَ بِجِدٍّ.»
+          <br/><button class="show-answer-btn" onclick="toggleAnswer(this)">اعرض الإجابة</button>
+<div class="quiz-answer">✅ <strong>لَنْ تَدْرُسِي</strong> بِجِدٍّ. (حُذِفَتِ النُّونُ)</div></div>
+</li>
+<li>
+<div>مَا عَلَامَةُ رَفْعِ الْأَفْعَالِ الْخَمْسَةِ؟ وَمَا عَلَامَةُ جَزْمِهَا؟ مَثِّلْ.
+          <br/><button class="show-answer-btn" onclick="toggleAnswer(this)">اعرض الإجابة</button>
+<div class="quiz-answer">✅ عَلَامَةُ الرَّفْعِ: ثُبُوتُ النُّونِ — مِثَالٌ: «يَكْتُبُونَ» / عَلَامَةُ الْجَزْمِ: حَذْفُ النُّونِ — مِثَالٌ: «لَمْ يَكْتُبُوا»</div></div>
+</li>
+<li>
+<div>حَوِّلِ الْجُمْلَةَ إِلَى الْمُضَارِعِ الْمَرْفُوعِ: «لَمْ يَكْتُبَا الدَّرْسَ.»
+          <br/><button class="show-answer-btn" onclick="toggleAnswer(this)">اعرض الإجابة</button>
+<div class="quiz-answer">✅ <strong>يَكْتُبَانِ</strong> الدَّرْسَ. (عَادَتِ النُّونُ)</div></div>
+</li>
+</ul>
+</div>
+</div>
+</article>
+<!-- ══════════════════════════════════════════ -->
+<!-- LESSON 22 -->
+<!-- ══════════════════════════════════════════ -->
+<article class="lesson-card" id="l22">
+<div class="lesson-header">
+<div class="lesson-num-badge">٢٢</div>
+<div class="lesson-title-wrap">
+<div class="lesson-num-text">الدَّرْسُ الثَّانِي وَالْعِشْرُونَ</div>
+<h2 class="lesson-title">الْأَفْعَالُ الصَّحِيحَةُ وَالْمُعْتَلَّةُ</h2>
+</div>
+</div>
+<div class="lesson-body">
+<div class="section-block">
+<h3 class="section-title"><span>📖</span> إِضَاءَةٌ</h3>
+<div class="def-box">
+        الْفِعْلُ مِنْ حَيْثُ الصِّحَّةُ وَالِاعْتِلَالُ يَنْقَسِمُ إِلَى قِسْمَيْنِ: <strong>صَحِيحٌ وَمُعْتَلٌّ</strong>.
+        <br/><br/>
+<strong>الْفِعْلُ الصَّحِيحُ:</strong> هُوَ كُلُّ فِعْلٍ خَلَتْ حُرُوفُهُ الْأَصْلِيَّةُ مِنْ حُرُوفِ الْعِلَّةِ (الْأَلِفُ، الْوَاوُ، الْيَاءُ).
+        <br/><strong>الْفِعْلُ الْمُعْتَلُّ:</strong> هُوَ كُلُّ فِعْلٍ كَانَ أَحَدُ حُرُوفِهِ الْأَصْلِيَّةِ حَرْفًا مِنْ حُرُوفِ الْعِلَّةِ.
+      </div>
+</div>
+<div class="section-block">
+<h3 class="section-title"><span>📊</span> أَنْوَاعُ الْفِعْلِ الصَّحِيحِ</h3>
+<div class="rule-grid">
+<div class="rule-card">
+<div class="rule-head">السَّالِمُ — سَلِمَتْ حُرُوفُهُ مِنَ الْهَمْزَةِ وَالتَّضْعِيفِ</div>
+          كَتَبَ، شَرِبَ، لَعِبَ، ذَهَبَ، جَلَسَ
+        </div>
+<div class="rule-card">
+<div class="rule-head">الْمَهْمُوزُ — أَحَدُ حُرُوفِهِ هَمْزَةٌ</div>
+          أَكَلَ، أَخَذَ، سَأَلَ، قَرَأَ، أَمَرَ
+        </div>
+<div class="rule-card">
+<div class="rule-head">الْمُضَعَّفُ — أَحَدُ حُرُوفِهِ مُكَرَّرٌ</div>
+          مَدَّ، شَدَّ، رَدَّ، عَدَّ، زَلْزَلَ
+        </div>
+</div>
+</div>
+<div class="section-block">
+<h3 class="section-title"><span>📊</span> أَنْوَاعُ الْفِعْلِ الْمُعْتَلِّ</h3>
+<div class="rule-grid">
+<div class="rule-card">
+<div class="rule-head">الْمِثَالُ — أَوَّلُهُ حَرْفُ عِلَّةٍ</div>
+          وَجَدَ، وَعَدَ، وَصَلَ، يَبِسَ
+        </div>
+<div class="rule-card">
+<div class="rule-head">الْأَجْوَفُ — وَسَطُهُ حَرْفُ عِلَّةٍ</div>
+          قَالَ، بَاعَ، نَامَ، صَامَ
+        </div>
+<div class="rule-card">
+<div class="rule-head">النَّاقِصُ — آخِرُهُ حَرْفُ عِلَّةٍ</div>
+          دَعَا، سَعَى، رَمَى، مَشَى، بَنَى
+        </div>
+<div class="rule-card">
+<div class="rule-head">اللَّفِيفُ — فِيهِ حَرْفَا عِلَّةٍ</div>
+<em>مَقْرُونٌ (مُتَجَاوِرَانِ):</em> شَوَى، رَوَى، كَوَى
+          <br/><em>مَفْرُوقٌ (بَيْنَهُمَا حَرْفٌ):</em> وَعَى، وَقَى، وَشَى
+        </div>
+</div>
+</div>
+<div class="quiz-section">
+<div class="quiz-title">تَدْرِيبَاتٌ وَتَمَارِينُ</div>
+<ul class="quiz-list">
+<li>
+<div>صَنِّفِ الْأَفْعَالَ التَّالِيَةَ: قَالَ / كَتَبَ / مَشَى / رَدَّ / وَصَلَ
+          <br/><button class="show-answer-btn" onclick="toggleAnswer(this)">اعرض الإجابة</button>
+<div class="quiz-answer">✅ قَالَ: أَجْوَفٌ — كَتَبَ: صَحِيحٌ سَالِمٌ — مَشَى: نَاقِصٌ — رَدَّ: مُضَعَّفٌ — وَصَلَ: مِثَالٌ</div></div>
+</li>
+<li>
+<div>مَا الْفَرْقُ بَيْنَ اللَّفِيفِ الْمَقْرُونِ وَاللَّفِيفِ الْمَفْرُوقِ؟ مَثِّلْ.
+          <br/><button class="show-answer-btn" onclick="toggleAnswer(this)">اعرض الإجابة</button>
+<div class="quiz-answer">✅ الْمَقْرُونُ: يَجْتَمِعُ فِيهِ حَرْفَا الْعِلَّةِ دُونَ أَنْ يَفْصِلَ بَيْنَهُمَا حَرْفٌ صَحِيحٌ — مِثَالٌ: شَوَى. / الْمَفْرُوقُ: يَفْرُقُ بَيْنَ حَرْفَيِ الْعِلَّةِ حَرْفٌ صَحِيحٌ — مِثَالٌ: وَقَى.</div></div>
+</li>
+<li>
+<div>صَنِّفِ الْأَفْعَالَ: سَأَلَ / نَامَ / دَعَا / وَعَدَ / رَوَى / مَدَّ
+          <br/><button class="show-answer-btn" onclick="toggleAnswer(this)">اعرض الإجابة</button>
+<div class="quiz-answer">✅ سَأَلَ: مَهْمُوزٌ — نَامَ: أَجْوَفٌ — دَعَا: نَاقِصٌ — وَعَدَ: مِثَالٌ — رَوَى: لَفِيفٌ مَقْرُونٌ — مَدَّ: مُضَعَّفٌ</div></div>
+</li>
+</ul>
+</div>
+</div>
+</article>
+<!-- ══════════════════════════════════════════ -->
+<!-- LESSON 23A -->
+<!-- ══════════════════════════════════════════ -->
+<article class="lesson-card" id="l23a">
+<div class="lesson-header">
+<div class="lesson-num-badge">٢٣أ</div>
+<div class="lesson-title-wrap">
+<div class="lesson-num-text">الدَّرْسُ الثَّالِثُ وَالْعِشْرُونَ — أَوَّلًا</div>
+<h2 class="lesson-title">إِسْنَادُ الْأَفْعَالِ الصَّحِيحَةِ إِلَى الضَّمَائِرِ</h2>
+</div>
+</div>
+<div class="lesson-body">
+<div class="section-block">
+<h3 class="section-title"><span>📖</span> إِضَاءَةٌ</h3>
+<div class="def-box">
+        • <strong>الْفِعْلُ الصَّحِيحُ السَّالِمُ:</strong> هُوَ مَا خَلَتْ حُرُوفُهُ الْأَصْلِيَّةُ مِنَ الْهَمْزَةِ وَالتَّضْعِيفِ — عِنْدَ إِسْنَادِهِ إِلَى الضَّمَائِرِ لَا يَحْدُثُ فِيهِ أَيُّ تَغْيِيرٍ.
+        <br/>• <strong>الْفِعْلُ الصَّحِيحُ الْمَهْمُوزُ:</strong> عِنْدَ إِسْنَادِهِ إِلَى الضَّمَائِرِ لَا يَحْدُثُ فِيهِ أَيُّ تَغْيِيرٍ، إِلَّا فِي حَالَةِ الْأَمْرِ مِنَ الْفِعْلِ (أَخَذَ) وَ(أَكَلَ) وَ(أَمَرَ) حَيْثُ تُحْذَفُ الْهَمْزَةُ.
+        <br/>• <strong>الْفِعْلُ الصَّحِيحُ الْمُضَعَّفُ:</strong> يُفَكُّ التَّضْعِيفُ إِذَا أُسْنِدَ إِلَى ضَمَائِرِ الرَّفْعِ الْمُتَحَرِّكَةِ (تَاءِ الْفَاعِلِ، نَا الْفَاعِلِينَ، نُونِ النِّسْوَةِ).
+      </div>
+</div>
+<div class="section-block">
+<h3 class="section-title"><span>📊</span> تَصْرِيفُ الْفِعْلِ الصَّحِيحِ السَّالِمِ (كَتَبَ) فِي الْمَاضِي</h3>
+<div class="decl-container">
+<table class="arabic-table">
+<thead>
+<tr><th>الضَّمِيرُ الْمُنْفَصِلُ</th><th>الضَّمِيرُ الْمُتَّصِلُ</th><th>الْفِعْلُ</th></tr>
+</thead>
+<tbody>
+<tr><td>أَنَا</td><td>تُ</td><td class="highlight-cell">كَتَبْتُ</td></tr>
+<tr><td>نَحْنُ</td><td>نَا</td><td class="highlight-cell">كَتَبْنَا</td></tr>
+<tr><td>أَنْتَ</td><td>تَ</td><td class="highlight-cell">كَتَبْتَ</td></tr>
+<tr><td>أَنْتِ</td><td>تِ</td><td class="highlight-cell">كَتَبْتِ</td></tr>
+<tr><td>أَنْتُمَا</td><td>تُمَا</td><td class="highlight-cell">كَتَبْتُمَا</td></tr>
+<tr><td>أَنْتُمْ</td><td>تُمْ</td><td class="highlight-cell">كَتَبْتُمْ</td></tr>
+<tr><td>أَنْتُنَّ</td><td>تُنَّ</td><td class="highlight-cell">كَتَبْتُنَّ</td></tr>
+<tr><td>هُوَ</td><td>—</td><td class="highlight-cell">كَتَبَ</td></tr>
+<tr><td>هِيَ</td><td>تْ</td><td class="highlight-cell">كَتَبَتْ</td></tr>
+<tr><td>هُمَا (مُذَكَّرٌ)</td><td>ا</td><td class="highlight-cell">كَتَبَا</td></tr>
+<tr><td>هُمَا (مُؤَنَّثٌ)</td><td>تَا</td><td class="highlight-cell">كَتَبَتَا</td></tr>
+<tr><td>هُمْ</td><td>وا</td><td class="highlight-cell">كَتَبُوا</td></tr>
+<tr><td>هُنَّ</td><td>نَ</td><td class="highlight-cell">كَتَبْنَ</td></tr>
+</tbody>
+</table>
+</div>
+</div>
+<div class="quiz-section">
+<div class="quiz-title">تَدْرِيبَاتٌ وَتَمَارِينُ</div>
+<ul class="quiz-list">
+<li>
+<div>صَرِّفْ فِعْلَ «ذَهَبَ» مَعَ: أَنَا / نَحْنُ / هُوَ / هِيَ / هُمْ
+          <br/><button class="show-answer-btn" onclick="toggleAnswer(this)">اعرض الإجابة</button>
+<div class="quiz-answer">✅ ذَهَبْتُ / ذَهَبْنَا / ذَهَبَ / ذَهَبَتْ / ذَهَبُوا</div></div>
+</li>
+<li>
+<div>صَرِّفْ فِعْلَ «مَدَّ» (مُضَعَّفٌ) مَعَ: أَنَا / أَنْتَ / هُمَا / هُنَّ
+          <br/><button class="show-answer-btn" onclick="toggleAnswer(this)">اعرض الإجابة</button>
+<div class="quiz-answer">✅ مَدَدْتُ (فُكَّ التَّضْعِيفُ) / مَدَدْتَ / مَدَّا / مَدَدْنَ (فُكَّ التَّضْعِيفُ)</div></div>
+</li>
+<li>
+<div>مَاذَا يَحْدُثُ لِلْفِعْلِ «أَكَلَ» فِي صِيغَةِ الْأَمْرِ؟
+          <br/><button class="show-answer-btn" onclick="toggleAnswer(this)">اعرض الإجابة</button>
+<div class="quiz-answer">✅ تُحْذَفُ الْهَمْزَةُ مِنَ الْأَمْرِ: «كُلْ» (بَدَلَ «اُؤْكُلْ»)</div></div>
+</li>
+</ul>
+</div>
+</div>
+</article>
+<!-- ══════════════════════════════════════════ -->
+<!-- LESSON 23B -->
+<!-- ══════════════════════════════════════════ -->
+<article class="lesson-card" id="l23b">
+<div class="lesson-header">
+<div class="lesson-num-badge">٢٣ب</div>
+<div class="lesson-title-wrap">
+<div class="lesson-num-text">الدَّرْسُ الثَّالِثُ وَالْعِشْرُونَ — ثَانِيًا</div>
+<h2 class="lesson-title">إِسْنَادُ الْأَفْعَالِ الْمُعْتَلَّةِ إِلَى الضَّمَائِرِ</h2>
+</div>
+</div>
+<div class="lesson-body">
+<div class="section-block">
+<h3 class="section-title"><span>📖</span> إِضَاءَةٌ</h3>
+<div class="def-box">
+        الْأَفْعَالُ الْمُعْتَلَّةُ: هِيَ الَّتِي يَكُونُ أَحَدُ حُرُوفِهَا الْأَصْلِيَّةِ حَرْفَ عِلَّةٍ (أَلِفٌ، وَاوٌ، يَاءٌ)، يَطْرَأُ عَلَيْهَا بَعْضُ التَّغْيِيرَاتِ عِنْدَ إِسْنَادِهَا إِلَى الضَّمَائِرِ.
+      </div>
+</div>
+<div class="section-block">
+<h3 class="section-title"><span>📊</span> تَصْرِيفُ الْأَجْوَفِ (قَالَ) وَالنَّاقِصِ (دَعَا) فِي الْمَاضِي</h3>
+<div class="decl-container">
+<table class="arabic-table">
+<thead>
+<tr><th>الضَّمِيرُ</th><th>قَالَ (الْأَجْوَفُ)</th><th>دَعَا (النَّاقِصُ)</th></tr>
+</thead>
+<tbody>
+<tr><td>أَنَا</td><td class="highlight-cell">قُلْتُ</td><td class="highlight-cell">دَعَوْتُ</td></tr>
+<tr><td>نَحْنُ</td><td class="highlight-cell">قُلْنَا</td><td class="highlight-cell">دَعَوْنَا</td></tr>
+<tr><td>أَنْتَ</td><td class="highlight-cell">قُلْتَ</td><td class="highlight-cell">دَعَوْتَ</td></tr>
+<tr><td>أَنْتِ</td><td class="highlight-cell">قُلْتِ</td><td class="highlight-cell">دَعَوْتِ</td></tr>
+<tr><td>أَنْتُمْ</td><td class="highlight-cell">قُلْتُمْ</td><td class="highlight-cell">دَعَوْتُمْ</td></tr>
+<tr><td>هُوَ</td><td class="highlight-cell">قَالَ</td><td class="highlight-cell">دَعَا</td></tr>
+<tr><td>هِيَ</td><td class="highlight-cell">قَالَتْ</td><td class="highlight-cell">دَعَتْ</td></tr>
+<tr><td>هُمَا</td><td class="highlight-cell">قَالَا</td><td class="highlight-cell">دَعَوَا</td></tr>
+<tr><td>هُمْ</td><td class="highlight-cell">قَالُوا</td><td class="highlight-cell">دَعَوْا</td></tr>
+<tr><td>هُنَّ</td><td class="highlight-cell">قُلْنَ</td><td class="highlight-cell">دَعَوْنَ</td></tr>
+</tbody>
+</table>
+</div>
+</div>
+<div class="note-box" style="margin-top:14px">
+<span class="note-label">📌 مُلَاحَظَةٌ مُهِمَّةٌ لِلْأَجْوَفِ:</span>
+      عِنْدَ إِسْنَادِهِ إِلَى ضَمَائِرِ الرَّفْعِ الْمُتَحَرِّكَةِ (تُ، تَ، تِ، نَا، تُمْ...) تُحْذَفُ عَيْنُ الْكَلِمَةِ وَتُضَمُّ الْفَاءُ إِذَا كَانَ الْحَرْفُ الْأَصْلِيُّ وَاوًا: قَالَ ← قُلْتُ.
+    </div>
+<div class="quiz-section">
+<div class="quiz-title">تَدْرِيبَاتٌ وَتَمَارِينُ</div>
+<ul class="quiz-list">
+<li>
+<div>صَرِّفْ «صَامَ» مَعَ: أَنَا / هُوَ / هُمْ / هُنَّ
+          <br/><button class="show-answer-btn" onclick="toggleAnswer(this)">اعرض الإجابة</button>
+<div class="quiz-answer">✅ صُمْتُ / صَامَ / صَامُوا / صُمْنَ</div></div>
+</li>
+<li>
+<div>صَرِّفْ «مَشَى» مَعَ: أَنَا / هِيَ / نَحْنُ
+          <br/><button class="show-answer-btn" onclick="toggleAnswer(this)">اعرض الإجابة</button>
+<div class="quiz-answer">✅ مَشَيْتُ / مَشَتْ / مَشَيْنَا</div></div>
+</li>
+<li>
+<div>لِمَاذَا نَقُولُ «قُلْتُ» وَلَيْسَ «قَالْتُ»؟
+          <br/><button class="show-answer-btn" onclick="toggleAnswer(this)">اعرض الإجابة</button>
+<div class="quiz-answer">✅ لِأَنَّ «قَالَ» فِعْلٌ أَجْوَفٌ، وَعِنْدَ إِسْنَادِهِ إِلَى ضَمَائِرِ الرَّفْعِ الْمُتَحَرِّكَةِ تُحْذَفُ عَيْنُ الْكَلِمَةِ (الْأَلِفُ) وَتُضَمُّ الْفَاءُ: قَالَ ← قُلْتُ.</div></div>
+</li>
+<li>
+<div>صَرِّفْ «بَاعَ» مَعَ: أَنَا / هُمَا / هُمْ
+          <br/><button class="show-answer-btn" onclick="toggleAnswer(this)">اعرض الإجابة</button>
+<div class="quiz-answer">✅ بِعْتُ / بَاعَا / بَاعُوا</div></div>
+</li>
+</ul>
+</div>
+</div>
+</article>
+<!-- ══════════════════════════════════════════ -->
+<!-- LESSON 24 -->
+<!-- ══════════════════════════════════════════ -->
+<article class="lesson-card" id="l24">
+<div class="lesson-header">
+<div class="lesson-num-badge">٢٤</div>
+<div class="lesson-title-wrap">
+<div class="lesson-num-text">الدَّرْسُ الرَّابِعُ وَالْعِشْرُونَ</div>
+<h2 class="lesson-title">الْجُمْلَةُ الْحَالِيَّةُ</h2>
+</div>
+</div>
+<div class="lesson-body">
+<div class="section-block">
+<h3 class="section-title"><span>📖</span> إِضَاءَةٌ</h3>
+<div class="def-box">
+        الْجُمْلَةُ الْحَالِيَّةُ: هِيَ جُمْلَةٌ (اسْمِيَّةٌ أَوْ فِعْلِيَّةٌ) تَأْتِي لِتُبَيِّنَ هَيْئَةَ صَاحِبِهَا عِنْدَ وُقُوعِ الْفِعْلِ، وَتَكُونُ فِي مَحَلِّ نَصْبٍ حَالٌ.
+        <br/><strong>صَاحِبُ الْحَالِ:</strong> هُوَ الِاسْمُ الَّذِي تُبَيِّنُ الْجُمْلَةُ الْحَالِيَّةُ هَيْئَتَهُ، وَيَكُونُ مَعْرِفَةً دَائِمًا.
+        <br/>يَأْتِي الْحَالُ الْمُفْرَدُ دَائِمًا <span class="tag mansoob">مَنْصُوبًا</span>، وَيَصِفُ فَاعِلًا أَوْ مَفْعُولًا بِهِ.
+      </div>
+</div>
+<div class="section-block">
+<h3 class="section-title"><span>⚡</span> أَنْوَاعُ الْحَالِ</h3>
+<div class="rule-grid">
+<div class="rule-card">
+<div class="rule-head">الْحَالُ الْمُفْرَدُ (مَنْصُوبٌ)</div>
+          جَاءَ الطَّالِبُ <strong>فَرِحًا</strong>.<br/>
+          رَأَيْتُ الطِّفْلَ <strong>نَائِمًا</strong>.
+        </div>
+<div class="rule-card">
+<div class="rule-head">الْحَالُ جُمْلَةٌ فِعْلِيَّةٌ</div>
+          جَاءَ أَحْمَدُ <strong>يَبْتَسِمُ</strong>.<br/>
+          دَخَلَ وَهُوَ <strong>يَحْمِلُ الْكِتَابَ</strong>.
+        </div>
+<div class="rule-card">
+<div class="rule-head">الْحَالُ بِالْوَاوِ (وَاوُ الْحَالِ)</div>
+          سَافَرْتُ <strong>وَالطَّقْسُ صَافٍ</strong>.<br/>
+          جِئْتُ <strong>وَالشَّمْسُ طَالِعَةٌ</strong>.
+        </div>
+</div>
+</div>
+<div class="quiz-section">
+<div class="quiz-title">تَدْرِيبَاتٌ وَتَمَارِينُ</div>
+<ul class="quiz-list">
+<li>
+<div>حَدِّدِ الْحَالَ فِي الْجُمْلَةِ: «عَادَ الطَّالِبُ مِنَ الْمَدْرَسَةِ فَرِحًا.»
+          <br/><button class="show-answer-btn" onclick="toggleAnswer(this)">اعرض الإجابة</button>
+<div class="quiz-answer">✅ <strong>فَرِحًا</strong> — حَالٌ مَنْصُوبٌ، يَصِفُ الطَّالِبَ حِينَ عَوْدَتِهِ</div></div>
+</li>
+<li>
+<div>أَنْشِئْ جُمْلَةً حَالِيَّةً بِاسْتِخْدَامِ: «ذَهَبَ + مُتَسَرِّعًا»
+          <br/><button class="show-answer-btn" onclick="toggleAnswer(this)">اعرض الإجابة</button>
+<div class="quiz-answer">✅ <strong>ذَهَبَ أَحْمَدُ مُتَسَرِّعًا.</strong></div></div>
+</li>
+<li>
+<div>مَا صَاحِبُ الْحَالِ فِي الْجُمْلَةِ: «رَأَيْتُ الطِّفْلَ نَائِمًا.»؟ وَمَا إِعْرَابُ الْحَالِ؟
+          <br/><button class="show-answer-btn" onclick="toggleAnswer(this)">اعرض الإجابة</button>
+<div class="quiz-answer">✅ صَاحِبُ الْحَالِ: «الطِّفْلَ» (مَعْرِفَةٌ، وَهُوَ مَفْعُولٌ بِهِ). / «نَائِمًا»: حَالٌ مَنْصُوبٌ وَعَلَامَةُ نَصْبِهِ الْفَتْحَةُ.</div></div>
+</li>
+<li>
+<div>اجْعَلِ الْجُمْلَتَيْنِ جُمْلَةً وَاحِدَةً بِاسْتِخْدَامِ وَاوِ الْحَالِ: «سَافَرْتُ. الطَّقْسُ بَارِدٌ.»
+          <br/><button class="show-answer-btn" onclick="toggleAnswer(this)">اعرض الإجابة</button>
+<div class="quiz-answer">✅ <strong>سَافَرْتُ وَالطَّقْسُ بَارِدٌ.</strong></div></div>
+</li>
+</ul>
+</div>
+</div>
+</article>
+<!-- ══════════════════════════════════════════ -->
+<!-- LESSON 25 -->
+<!-- ══════════════════════════════════════════ -->
+<article class="lesson-card" id="l25">
+<div class="lesson-header">
+<div class="lesson-num-badge">٢٥</div>
+<div class="lesson-title-wrap">
+<div class="lesson-num-text">الدَّرْسُ الْخَامِسُ وَالْعِشْرُونَ</div>
+<h2 class="lesson-title">الْفِعْلُ الْمَبْنِيُّ لِلْمَجْهُولِ</h2>
+</div>
+</div>
+<div class="lesson-body">
+<div class="section-block">
+<h3 class="section-title"><span>📖</span> إِضَاءَةٌ</h3>
+<div class="def-box">
+        الْفِعْلُ الْمَبْنِيُّ لِلْمَجْهُولِ هُوَ الْفِعْلُ الَّذِي يُذْكَرُ بَعْدَهُ الْمَفْعُولُ بِهِ وَلَا يُذْكَرُ الْفَاعِلُ؛ لِأَنَّنَا لَا نَعْرِفُ مَنْ قَامَ بِالْفِعْلِ، أَوْ لَا نُرِيدُ أَنْ نَذْكُرَهُ.
+        <br/>وَيَحُلُّ الْمَفْعُولُ بِهِ مَحَلَّ الْفَاعِلِ وَيُسَمَّى <strong>نَائِبَ الْفَاعِلِ</strong> وَيَكُونُ مَرْفُوعًا.
+      </div>
+</div>
+<div class="section-block">
+<h3 class="section-title"><span>📊</span> كَيْفِيَّةُ صِيَاغَةِ الْمَجْهُولِ</h3>
+<div class="decl-container">
+<table class="arabic-table">
+<thead>
+<tr><th>نَوْعُ الْفِعْلِ</th><th>الصِّيغَةُ فِي الْمَبْنِيِّ لِلْمَعْلُومِ</th><th>الصِّيغَةُ فِي الْمَبْنِيِّ لِلْمَجْهُولِ</th><th>مِثَالٌ</th></tr>
+</thead>
+<tbody>
+<tr>
+<td class="highlight-cell">الْمَاضِي</td>
+<td>فَعَلَ</td>
+<td><strong>فُعِلَ</strong> — يُضَمُّ أَوَّلُهُ وَيُكْسَرُ مَا قَبْلَ آخِرِهِ</td>
+<td>كَتَبَ ← <strong>كُتِبَ</strong><br/>كَتَبَ الطَّالِبُ الدَّرْسَ ← كُتِبَ الدَّرْسُ</td>
+</tr>
+<tr>
+<td class="highlight-cell">الْمُضَارِعُ</td>
+<td>يَفْعَلُ</td>
+<td><strong>يُفْعَلُ</strong> — يُضَمُّ أَوَّلُهُ وَيُفْتَحُ مَا قَبْلَ آخِرِهِ</td>
+<td>يَكْتُبُ ← <strong>يُكْتَبُ</strong><br/>يَكْتُبُ الطَّالِبُ الدَّرْسَ ← يُكْتَبُ الدَّرْسُ</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+<div class="section-block">
+<h3 class="section-title"><span>💬</span> أَمْثِلَةٌ مُقَارَنَةٌ</h3>
+<div class="two-col">
+<div class="note-box">
+<span class="note-label">الْمَعْلُومُ (الْفَاعِلُ مَذْكُورٌ)</span>
+          كَتَبَ <u>الطَّالِبُ</u> الدَّرْسَ.<br/>
+          يَقْرَأُ <u>أَحْمَدُ</u> الْقُرْآنَ.<br/>
+          فَتَحَ <u>الْمُدِيرُ</u> الْبَابَ.
+        </div>
+<div class="note-box">
+<span class="note-label">الْمَجْهُولُ (الْفَاعِلُ مَحْذُوفٌ)</span>
+          كُتِبَ <u>الدَّرْسُ</u>.<br/>
+          يُقْرَأُ <u>الْقُرْآنُ</u>.<br/>
+          فُتِحَ <u>الْبَابُ</u>.
+        </div>
+</div>
+</div>
+<div class="quiz-section">
+<div class="quiz-title">تَدْرِيبَاتٌ وَتَمَارِينُ</div>
+<ul class="quiz-list">
+<li>
+<div>حَوِّلْ إِلَى الْمَجْهُولِ: «فَتَحَ الْمُدِيرُ الْبَابَ.»
+          <br/><button class="show-answer-btn" onclick="toggleAnswer(this)">اعرض الإجابة</button>
+<div class="quiz-answer">✅ <strong>فُتِحَ الْبَابُ.</strong> (الْبَابُ: نَائِبُ فَاعِلٍ مَرْفُوعٌ)</div></div>
+</li>
+<li>
+<div>حَوِّلْ إِلَى الْمَجْهُولِ: «يَشْرَحُ الْمُعَلِّمُ الدَّرْسَ.»
+          <br/><button class="show-answer-btn" onclick="toggleAnswer(this)">اعرض الإجابة</button>
+<div class="quiz-answer">✅ <strong>يُشْرَحُ الدَّرْسُ.</strong></div></div>
+</li>
+<li>
+<div>أَعْرِبْ نَائِبَ الْفَاعِلِ فِي: «كُتِبَ الْكِتَابُ.»
+          <br/><button class="show-answer-btn" onclick="toggleAnswer(this)">اعرض الإجابة</button>
+<div class="quiz-answer">✅ <strong>الْكِتَابُ</strong>: نَائِبُ فَاعِلٍ مَرْفُوعٌ وَعَلَامَةُ رَفْعِهِ الضَّمَّةُ</div></div>
+</li>
+<li>
+<div>صُغِ الْمُضَارِعَ الْمَجْهُولَ مِنْ: شَرِبَ / قَرَأَ / فَهِمَ
+          <br/><button class="show-answer-btn" onclick="toggleAnswer(this)">اعرض الإجابة</button>
+<div class="quiz-answer">✅ يُشْرَبُ / يُقْرَأُ / يُفْهَمُ</div></div>
+</li>
+<li>
+<div>مَتَى نَسْتَخْدِمُ الْفِعْلَ الْمَبْنِيَّ لِلْمَجْهُولِ؟ اذْكُرْ سَبَبَيْنِ.
+          <br/><button class="show-answer-btn" onclick="toggleAnswer(this)">اعرض الإجابة</button>
+<div class="quiz-answer">✅ ١. حِينَ لَا نَعْرِفُ مَنْ قَامَ بِالْفِعْلِ — ٢. حِينَ لَا نُرِيدُ ذِكْرَ الْفَاعِلِ.</div></div>
+</li>
+</ul>
+</div>
+</div>
+</article>
+<!-- ============================================================ -->
+<!-- SUMMARY TABLE -->
+<!-- ============================================================ -->
+<div class="ornamental-divider">❖ ✦ ❖ ✦ ❖ ✦ ❖</div>
+<article class="lesson-card" style="margin-top:40px">
+<div class="lesson-header" style="background:linear-gradient(135deg,#1a5f3a,#2a8050)">
+<div class="lesson-num-badge" style="background:linear-gradient(135deg,#c8e6c9,#a5d6a7);color:#1a5f3a">✦</div>
+<div class="lesson-title-wrap">
+<div class="lesson-num-text" style="color:#a5d6a7">ملخص شامل</div>
+<h2 class="lesson-title">جدول المراجعة السريعة</h2>
+</div>
+</div>
+<div class="lesson-body">
+<div class="decl-container">
+<table class="arabic-table">
+<thead>
+<tr><th>#</th><th>الموضوع</th><th>الكلمة المفتاحية</th><th>علامة الإعراب</th></tr>
+</thead>
+<tbody>
+<tr><td>١</td><td>أسماء الإشارة</td><td>هذان/هاتان/هؤلاء</td><td>مبنية</td></tr>
+<tr><td>٢</td><td>أدوات الاستفهام</td><td>من/ما/متى/أين/كيف/كم</td><td>مبنية</td></tr>
+<tr><td>٣</td><td>المثنى</td><td>ـانِ / ـيْنِ</td><td>الألف رفعًا / الياء نصبًا وجرًا</td></tr>
+<tr><td>٤</td><td>إعراب المفرد</td><td>ضمة / فتحة / كسرة</td><td>الأصلية</td></tr>
+<tr><td>٥</td><td>حروف الجر</td><td>في/من/إلى/على/عن/ل/ب</td><td>تجر الاسم بعدها</td></tr>
+<tr><td>٦</td><td>حروف المعاني</td><td>و/أو/لكن/ثم/ف/لا/إنَّ</td><td>حسب نوعها</td></tr>
+<tr><td>٧</td><td>الخبر</td><td>مفرد/جملة/شبه جملة</td><td>مرفوع دائمًا</td></tr>
+<tr><td>٨</td><td>النعت</td><td>يتبع المنعوت في أربعة</td><td>يتبع المنعوت</td></tr>
+<tr><td>١٠</td><td>الجملة الفعلية</td><td>فعل + فاعل + مفعول</td><td>فاعل مرفوع / مفعول منصوب</td></tr>
+<tr><td>١٥</td><td>أدوات النفي</td><td>لا/لم/لن/ليس</td><td>لم تجزم / لن تنصب</td></tr>
+<tr><td>١٨</td><td>كان</td><td>ترفع الاسم وتنصب الخبر</td><td>اسم مرفوع / خبر منصوب</td></tr>
+<tr><td>١٩</td><td>إنَّ</td><td>تنصب الاسم وترفع الخبر</td><td>اسم منصوب / خبر مرفوع</td></tr>
+<tr><td>٢٠</td><td>الأسماء الخمسة</td><td>أب/أخ/حم/فو/ذو</td><td>و رفعًا / ا نصبًا / ي جرًا</td></tr>
+<tr><td>٢١</td><td>الأفعال الخمسة</td><td>ثبوت النون رفعًا</td><td>حذف النون نصبًا وجزمًا</td></tr>
+<tr><td>٢٥</td><td>المبني للمجهول</td><td>ضم أول الفعل / كسر ما قبل الآخر</td><td>نائب فاعل مرفوع</td></tr>
+</tbody>
+</table>
+</div>
+</div>
+</article>
+</main>
+<footer class="site-footer">
+<p>تراكيب لغوية ٢ — المستوى الثاني | ورقة المراجعة الشاملة للدروس ١–٢٥</p>
+<p style="margin-top:8px"><strong>بالتوفيق والنجاح إن شاء الله 🌙</strong></p>
+</footer>
+<script>
+
+function toggleAnswer(btn) {
+  const answer = btn.nextElementSibling;
+  if (answer.classList.contains('visible')) {
+    answer.classList.remove('visible');
+    btn.textContent = 'اعرض الإجابة';
+  } else {
+    answer.classList.add('visible');
+    btn.textContent = 'أخفِ الإجابة';
+  }
+}
+
+// Progress bar
+window.addEventListener('scroll', () => {
+  const scrollTop = window.scrollY;
+  const docHeight = document.body.scrollHeight - window.innerHeight;
+  const progress = (scrollTop / docHeight) * 100;
+  document.getElementById('progressBar').style.width = progress + '%';
+  
+  const btn = document.getElementById('backTop');
+  if (scrollTop > 400) btn.classList.add('visible');
+  else btn.classList.remove('visible');
+});
+
+// Show/hide answers
+function toggleAnswer(btn) {
+  const answer = btn.nextElementSibling;
+  if (answer.style.display === 'block') {
+    answer.style.display = 'none';
+    btn.textContent = 'اعرض الإجابة';
+  } else {
+    answer.style.display = 'block';
+    btn.textContent = 'أخفِ الإجابة';
+  }
+}
+
+// Animate cards on scroll
+const observer = new IntersectionObserver((entries) => {
+  entries.forEach((entry, i) => {
+    if (entry.isIntersecting) {
+      entry.target.style.animationDelay = '0s';
+      entry.target.style.animationPlayState = 'running';
+    }
+  });
+}, { threshold: 0.1 });
+
+document.querySelectorAll('.lesson-card').forEach(card => {
+  card.style.animationPlayState = 'paused';
+  observer.observe(card);
+});
+</script>
+<script>
+document.addEventListener('DOMContentLoaded', function () {
+  document.querySelectorAll('a[href^="#"]').forEach(function (link) {
+    link.addEventListener('click', function (e) {
+      var id = this.getAttribute('href').slice(1);
+      var target = document.getElementById(id);
+      if (target) {
+        e.preventDefault();
+        target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        history.replaceState(null, '', '#' + id);
+      }
+    });
+  });
+});
+</script></body>
+</html>
